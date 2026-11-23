@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Instant Theme Detection Script (Prevents FOUC) -->
+    <script>
+      (function() {
+        try {
+          var saved = localStorage.getItem('portfolio_theme');
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'dark' || (!saved && systemDark) || (saved === 'system' && systemDark) ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- SEO & Metadata -->
+    <title>Devendra Mukati — Full Stack Web Developer & MERN Architect</title>
+    <meta
+      name="description"
+      content="Devendra Mukati is a Full Stack Web Developer & MERN Architect specializing in high-throughput APIs, reactive distributed interfaces, and production web systems."
+    />
+    <meta
+      name="keywords"
+      content="Devendra Mukati, Full Stack Developer, MERN Stack Developer, React.js, Node.js, Express.js, MongoDB, JavaScript Engineer, Software Architect"
+    />
+    <meta name="author" content="Devendra Mukati" />
+    <meta name="theme-color" content="#F4F2EC" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://devendramukati.dev" />
+    <meta property="og:title" content="Devendra Mukati — Full Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Full Stack Web Developer crafting scalable applications, powerful APIs, and exceptional user experiences."
+    />
+
+    <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased overflow-x-hidden selection:bg-[var(--selection-bg)] selection:text-[var(--selection-text)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

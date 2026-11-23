@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@layer base {
+  :root, [data-theme="light"] {
+    --bg-primary: #F4F2EC;
+    --bg-secondary: #E7E9EF;
+    --bg-stone: #D9D6CE;
+    --bg-card: #FFFFFF;
+    --bg-card-subtle: #F4F2EC;
+    --bg-card-hover: #FAF9F5;
+    --text-primary: #17191C;
+    --text-secondary: #2C3038;
+    --text-muted: #5A6270;
+    --text-inverse: #F4F2EC;
+    --border-primary: #17191C;
+    --border-secondary: #D9D6CE;
+    --border-subtle: #E6E4DD;
+    --accent-primary: #3157D5;
+    --accent-primary-hover: #2342A8;
+    --accent-subtle: rgba(49, 87, 213, 0.08);
+    --accent-border: rgba(49, 87, 213, 0.3);
+    --highlight-lime: #B8D96A;
+    --highlight-lime-text: #17191C;
+    --header-bg: rgba(244, 242, 236, 0.94);
+    --footer-bg: #E7E9EF;
+    --shadow-offset: 4px 4px 0px #17191C;
+    --shadow-offset-sm: 2px 2px 0px #17191C;
+    --shadow-offset-stone: 3px 3px 0px #D9D6CE;
+    --grid-line-color: rgba(23, 25, 28, 0.05);
+    --code-workspace-bg: #131518;
+    --code-workspace-header: #1C1F24;
+    --code-workspace-border: #17191C;
+    --selection-bg: #3157D5;
+    --selection-text: #FFFFFF;
+    color-scheme: light;
+  }
+
+  [data-theme="dark"], .dark {
+    --bg-primary: #07090e;
+    --bg-secondary: #0c0f17;
+    --bg-stone: #1a2234;
+    --bg-card: #0d111a;
+    --bg-card-subtle: #121824;
+    --bg-card-hover: #141c2c;
+    --text-primary: #f8fafc;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-inverse: #07090e;
+    --border-primary: #2a364f;
+    --border-secondary: #1e293b;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --accent-primary: #38bdf8;
+    --accent-primary-hover: #60a5fa;
+    --accent-subtle: rgba(56, 189, 248, 0.12);
+    --accent-border: rgba(56, 189, 248, 0.3);
+    --highlight-lime: #34d399;
+    --highlight-lime-text: #07090e;
+    --header-bg: rgba(7, 9, 14, 0.94);
+    --footer-bg: #05070b;
+    --shadow-offset: 4px 4px 0px rgba(0, 0, 0, 0.7);
+    --shadow-offset-sm: 2px 2px 0px rgba(0, 0, 0, 0.6);
+    --shadow-offset-stone: 3px 3px 0px rgba(30, 41, 59, 0.8);
+    --grid-line-color: rgba(255, 255, 255, 0.04);
+    --code-workspace-bg: #090c12;
+    --code-workspace-header: #0f1420;
+    --code-workspace-border: #1e293b;
+    --selection-bg: #38bdf8;
+    --selection-text: #07090e;
+    color-scheme: dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Smooth Theme Transition on surfaces */
+  html, body, header, footer, main, nav, section, div, button, input, textarea {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-duration: 250ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html, body, header, footer, main, nav, section, div, button, input, textarea {
+      transition: none !important;
+    }
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  ::selection {
+    background: var(--selection-bg);
+    color: var(--selection-text);
+  }
+
+  /* Editorial custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-secondary);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-primary);
+  }
+}
+
+/* Swiss Grid pattern using theme-aware variable */
+.bg-grid-editorial {
+  background-image: linear-gradient(to right, var(--grid-line-color) 1px, transparent 1px),
+                    linear-gradient(to bottom, var(--grid-line-color) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
