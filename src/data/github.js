@@ -14,40 +14,31 @@ export const githubData = {
   },
   featuredRepos: [
     {
-      name: "agriebook-hub-platform",
-      description: "Comprehensive digital agriculture platform featuring ebook distribution, real-time agronomist consults, and admin portal.",
+      name: "gharzo-reality-platform",
+      description: "Multi-panel commercial real estate platform with public discovery, superadmin console, and permission-based subadmin portal.",
       language: "JavaScript",
-      stars: 12,
-      forks: 3,
+      stars: 14,
+      forks: 4,
+      url: "https://github.com/Dev22R",
+      tags: ["react", "express", "mongodb", "jwt-rbac"]
+    },
+    {
+      name: "agriebook-hub-platform",
+      description: "Comprehensive digital agriculture platform featuring 4 synchronized panels, ebook reader, and Socket.IO expert consults.",
+      language: "JavaScript",
+      stars: 16,
+      forks: 5,
       url: "https://github.com/Dev22R",
       tags: ["react", "express", "mongodb", "socket-io"]
     },
     {
-      name: "art-by-radhika-booking",
-      description: "Bridal mehndi appointment scheduling system with Razorpay integration and automated calendar slot locks.",
+      name: "campuscloud360-platform",
+      description: "Enterprise education management system with decoupled Account, Sports, and Library departmental administration portals.",
       language: "JavaScript",
-      stars: 8,
-      forks: 2,
+      stars: 12,
+      forks: 3,
       url: "https://github.com/Dev22R",
-      tags: ["react", "nodejs", "razorpay", "jwt"]
-    },
-    {
-      name: "gharzo-real-estate",
-      description: "Modern real estate listing and discovery platform with advanced compound filtering and responsive property matrices.",
-      language: "JavaScript",
-      stars: 10,
-      forks: 4,
-      url: "https://github.com/Dev22R",
-      tags: ["react", "tailwind", "express", "mongodb"]
-    },
-    {
-      name: "livekit-video-app",
-      description: "Ultra low-latency one-to-one video calling application powered by LiveKit SFU and Node.js token dispatch.",
-      language: "JavaScript",
-      stars: 15,
-      forks: 5,
-      url: "https://github.com/Dev22R",
-      tags: ["webrtc", "livekit", "react", "nodejs"]
+      tags: ["react", "nodejs", "mongodb", "department-scopes"]
     }
   ]
 };

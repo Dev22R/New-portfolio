@@ -71,7 +71,7 @@ export default function FeaturedSystemsSection({ projects }) {
             <div className="lg:col-span-4 bg-[var(--bg-card)] border border-[var(--border-secondary)] p-4 sm:p-5 shadow-[var(--shadow-offset-stone)]">
               <div className="flex items-center justify-between border-b border-[var(--border-secondary)] pb-2 mb-3 font-mono text-[11px]">
                 <span className="text-[var(--text-muted)] uppercase">PORTFOLIO DOCKET</span>
-                <span className="font-bold text-[var(--accent-primary)]">04 SYSTEMS</span>
+                <span className="font-bold text-[var(--accent-primary)]">03 MULTI-PANEL PLATFORMS</span>
               </div>
               <p className="font-mono text-xs text-[var(--text-secondary)] mb-4 leading-normal">
                 Audited codebase, verified database indexing, and sub-100ms API response envelopes.
@@ -540,7 +540,7 @@ export default function FeaturedSystemsSection({ projects }) {
             to="/projects"
             className="font-bold text-[var(--accent-primary)] hover:text-[var(--text-primary)] inline-flex items-center gap-1 whitespace-nowrap transition-colors"
           >
-            <span>VIEW ALL 4 ARCHITECTURES</span>
+            <span>VIEW ALL 3 MULTI-PANEL PLATFORMS</span>
             <ChevronRight className="w-4 h-4" />
           </Link>
         </div>
