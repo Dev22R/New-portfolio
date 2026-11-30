@@ -1,188 +1,241 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
-import Button from "../common/Button";
-import { personalData } from "../../data/personal";
+import Button from "./Button";
+import Card from "./Card";
+import { personalData, siteConfig } from "../../data/portfolio";
+import {
+  resetContactState,
+  setContactSuccess,
+  setContactValidationError,
+  submitContactMessage
+} from "../../store/slices/contactSlice";
 
+const INITIAL_FORM = {
+  name: "",
+  email: "",
+  subject: "",
+  message: "",
+  website: "" // Honeypot field (must remain empty for real users)
+};
+
+/**
+ * Contact form with client-side validation, honeypot spam protection,
+ * Redux-powered backend API submission (POST /api/v1/contact), and mailto fallback.
+ */
 export default function ContactForm() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: ""
-  });
+  const dispatch = useDispatch();
+  const { status, feedback } = useSelector((state) => state.contact);
+  const [formData, setFormData] = useState(INITIAL_FORM);
 
-  const [status, setStatus] = useState("idle");
-  const [errorMessage, setErrorMessage] = useState("");
+  useEffect(() => {
+    return () => {
+      dispatch(resetContactState());
+    };
+  }, [dispatch]);
 
   const handleChange = (e) => {
-    setFormData((prev) => ({
-      ...prev,
-      [e.target.name]: e.target.value
-    }));
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
+    if (status === "error" || status === "success") {
+      dispatch(resetContactState());
+    }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    if (!formData.name.trim()) {
-      setStatus("error");
-      setErrorMessage("Please enter your name.");
+    const trimmedName = formData.name.trim();
+    const trimmedEmail = formData.email.trim();
+    const trimmedSubject = formData.subject.trim();
+    const trimmedMessage = formData.message.trim();
+
+    if (!trimmedName || trimmedName.length > 80) {
+      dispatch(setContactValidationError("Please enter your name (1-80 characters)."));
       return;
     }
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(formData.email)) {
-      setStatus("error");
-      setErrorMessage("Please enter a valid email address.");
+    if (!emailRegex.test(trimmedEmail) || trimmedEmail.length > 254) {
+      dispatch(setContactValidationError("Please enter a valid email address."));
       return;
     }
 
-    if (!formData.message.trim() || formData.message.length < 10) {
-      setStatus("error");
-      setErrorMessage("Message must be at least 10 characters long.");
+    if (trimmedSubject.length > 120) {
+      dispatch(setContactValidationError("Subject must be 120 characters or fewer."));
       return;
     }
 
-    setStatus("submitting");
+    if (!trimmedMessage || trimmedMessage.length > 2000) {
+      dispatch(setContactValidationError("Please enter a message (1-2000 characters)."));
+      return;
+    }
 
-    setTimeout(() => {
-      const mailtoUrl = `mailto:${personalData.contact.email}?subject=${encodeURIComponent(
-        `[Portfolio Inquiry] ${formData.subject || "Collaboration"}`
-      )}&body=${encodeURIComponent(
-        `Hi Devendra,\n\nName: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}\n`
-      )}`;
+    if (siteConfig.apiUrl) {
+      try {
+        await dispatch(
+          submitContactMessage({
+            name: trimmedName,
+            email: trimmedEmail,
+            subject: trimmedSubject,
+            message: trimmedMessage,
+            website: formData.website
+          })
+        ).unwrap();
+        setFormData(INITIAL_FORM);
+      } catch {
+        // Error state and feedback are handled by contactSlice
+      }
+      return;
+    }
 
-      window.location.href = mailtoUrl;
-      setStatus("success");
-    }, 500);
+    // Fallback to mailto when VITE_API_URL is not configured yet
+    const mailtoUrl = `mailto:${personalData.contact.email}?subject=${encodeURIComponent(
+      trimmedSubject || "Portfolio Inquiry"
+    )}&body=${encodeURIComponent(
+      `Hi Devendra,\n\nName: ${trimmedName}\nEmail: ${trimmedEmail}\n\n${trimmedMessage}`
+    )}`;
+
+    window.location.href = mailtoUrl;
+    dispatch(
+      setContactSuccess(
+        `Opening your email client. You can also write directly to ${personalData.contact.email}.`
+      )
+    );
   };
 
   return (
-    <form
-      onSubmit={handleSubmit}
-      className="bg-[var(--bg-card)] border-2 border-[var(--border-primary)] p-6 sm:p-8 shadow-[var(--shadow-offset)] space-y-5"
-    >
-      <div className="border-b border-[var(--border-secondary)] pb-3 mb-4">
-        <span className="font-mono text-xs uppercase tracking-widest text-[var(--accent-primary)] font-bold block mb-1">
-          [ INTAKE // COMMUNICATION ]
-        </span>
-        <h3 className="font-display text-xl font-bold text-[var(--text-primary)]">
-          Send a Direct Message
-        </h3>
-      </div>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {/* Name */}
+    <Card className="p-6 sm:p-8">
+      <form onSubmit={handleSubmit} noValidate className="space-y-5">
         <div>
-          <label
-            htmlFor="name"
-            className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)] font-semibold mb-1.5"
-          >
-            Your Name *
-          </label>
+          <h2 className="font-display text-xl font-bold text-[var(--text-primary)]">
+            Send a Message
+          </h2>
+          <p className="text-sm text-[var(--text-muted)] mt-1">
+            Share details about a role, internship, or project.
+          </p>
+        </div>
+
+        {/* Honeypot anti-spam field */}
+        <div className="sr-only" aria-hidden="true">
+          <label htmlFor="website">Leave this field empty</label>
           <input
+            id="website"
+            name="website"
             type="text"
-            id="name"
-            name="name"
-            required
-            value={formData.name}
+            tabIndex={-1}
+            autoComplete="off"
+            value={formData.website}
             onChange={handleChange}
-            placeholder="e.g. John Doe"
-            className="w-full px-3.5 py-2.5 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)] rounded-none font-sans"
           />
         </div>
 
-        {/* Email */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label
+              htmlFor="contact-name"
+              className="block text-sm font-medium text-[var(--text-primary)] mb-1.5"
+            >
+              Name <span className="text-[var(--accent)]">*</span>
+            </label>
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              required
+              autoComplete="name"
+              value={formData.name}
+              onChange={handleChange}
+              placeholder="Your name"
+              className="w-full min-h-[44px] px-3.5 py-2.5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]"
+            />
+          </div>
+
+          <div>
+            <label
+              htmlFor="contact-email"
+              className="block text-sm font-medium text-[var(--text-primary)] mb-1.5"
+            >
+              Email <span className="text-[var(--accent)]">*</span>
+            </label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              required
+              autoComplete="email"
+              value={formData.email}
+              onChange={handleChange}
+              placeholder="you@company.com"
+              className="w-full min-h-[44px] px-3.5 py-2.5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]"
+            />
+          </div>
+        </div>
+
         <div>
           <label
-            htmlFor="email"
-            className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)] font-semibold mb-1.5"
+            htmlFor="contact-subject"
+            className="block text-sm font-medium text-[var(--text-primary)] mb-1.5"
           >
-            Email Address *
+            Subject
           </label>
           <input
-            type="email"
-            id="email"
-            name="email"
-            required
-            value={formData.email}
+            id="contact-subject"
+            name="subject"
+            type="text"
+            value={formData.subject}
             onChange={handleChange}
-            placeholder="e.g. john@company.com"
-            className="w-full px-3.5 py-2.5 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)] rounded-none font-sans"
+            placeholder="Full Stack Role / Project Inquiry"
+            className="w-full min-h-[44px] px-3.5 py-2.5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]"
           />
         </div>
-      </div>
 
-      {/* Subject */}
-      <div>
-        <label
-          htmlFor="subject"
-          className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)] font-semibold mb-1.5"
-        >
-          Subject
-        </label>
-        <input
-          type="text"
-          id="subject"
-          name="subject"
-          value={formData.subject}
-          onChange={handleChange}
-          placeholder="e.g. Full-Time Opportunity / Project Inquiry"
-          className="w-full px-3.5 py-2.5 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)] rounded-none font-sans"
-        />
-      </div>
-
-      {/* Message */}
-      <div>
-        <label
-          htmlFor="message"
-          className="block font-mono text-[11px] uppercase tracking-wider text-[var(--text-primary)] font-semibold mb-1.5"
-        >
-          Message *
-        </label>
-        <textarea
-          id="message"
-          name="message"
-          rows={5}
-          required
-          value={formData.message}
-          onChange={handleChange}
-          placeholder="Detail your engineering requirements, project scope, or opportunity..."
-          className="w-full px-3.5 py-2.5 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)]/60 focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)] rounded-none font-sans resize-none"
-        />
-      </div>
-
-      {/* Error state */}
-      {status === "error" && (
-        <div className="p-3 bg-rose-500/10 border border-rose-500/30 text-rose-500 text-xs font-mono flex items-center gap-2">
-          <AlertCircle className="w-4 h-4 shrink-0" />
-          <span>{errorMessage}</span>
+        <div>
+          <label
+            htmlFor="contact-message"
+            className="block text-sm font-medium text-[var(--text-primary)] mb-1.5"
+          >
+            Message <span className="text-[var(--accent)]">*</span>
+          </label>
+          <textarea
+            id="contact-message"
+            name="message"
+            rows={5}
+            required
+            value={formData.message}
+            onChange={handleChange}
+            placeholder="Tell me about the opportunity or project..."
+            className="w-full px-3.5 py-2.5 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-primary)] text-[var(--text-primary)] text-sm placeholder:text-[var(--text-muted)] resize-y"
+          />
         </div>
-      )}
 
-      {/* Success state */}
-      {status === "success" && (
-        <div className="p-3 bg-[var(--highlight-lime)]/20 border border-[var(--border-primary)] text-[var(--text-primary)] text-xs font-mono flex items-center gap-2">
-          <CheckCircle2 className="w-4 h-4 shrink-0 text-[var(--text-primary)]" />
-          <span>
-            Email client opened! You can also email directly at <strong>{personalData.contact.email}</strong>.
-          </span>
+        <div aria-live="polite">
+          {status === "error" && (
+            <div className="p-3.5 rounded-[var(--radius-md)] border border-rose-500/30 bg-rose-500/10 text-rose-600 dark:text-rose-400 text-sm flex items-start gap-2">
+              <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
+              <span>{feedback}</span>
+            </div>
+          )}
+
+          {status === "success" && (
+            <div className="p-3.5 rounded-[var(--radius-md)] border border-[var(--status-border)] bg-[var(--status-bg)] text-[var(--status-fg)] text-sm flex items-start gap-2">
+              <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5" aria-hidden="true" />
+              <span>{feedback}</span>
+            </div>
+          )}
         </div>
-      )}
 
-      {/* Submit button */}
-      <div className="pt-2">
         <Button
           type="submit"
-          variant="cobalt"
+          variant="primary"
           size="md"
           icon={status === "submitting" ? Loader2 : Send}
           disabled={status === "submitting"}
           className="w-full sm:w-auto"
         >
-          {status === "submitting" ? "PREPARING DISPATCH..." : "DISPATCH MESSAGE [→]"}
+          {status === "submitting" ? "Sending..." : "Send Message"}
         </Button>
-      </div>
-    </form>
+      </form>
+    </Card>
   );
 }

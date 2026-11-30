@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="16" fill="#07090e"/>
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="2"/>
-  <path d="M18 20L18 44C18 44 26 44 30 40C34 36 34 28 30 24C26 20 18 20 18 20Z" stroke="url(#paint0_linear)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M38 44L44 20L48 34L52 20L58 44" stroke="url(#paint1_linear)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <defs>
-    <linearGradient id="paint0_linear" x1="18" y1="20" x2="34" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#818cf8"/>
-    </linearGradient>
-    <linearGradient id="paint1_linear" x1="38" y1="20" x2="58" y2="44" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#c084fc"/>
-    </linearGradient>
-  </defs>
+  <rect width="64" height="64" rx="14" fill="#16181D" />
+  <rect x="4" y="4" width="56" height="56" rx="11" stroke="#264BC8" stroke-width="2" />
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="#F4F2EC"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-weight="700"
+    font-size="24"
+    letter-spacing="-1"
+  >
+    DM
+  </text>
 </svg>

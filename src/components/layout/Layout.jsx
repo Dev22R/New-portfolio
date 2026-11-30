@@ -1,47 +1,47 @@
-import React, { useState } from "react";
+import React from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import Navbar from "./Navbar";
+import MobileBottomNav from "./MobileBottomNav";
 import Footer from "./Footer";
-import ResumeModal from "../ui/ResumeModal";
 import ScrollToTop from "../common/ScrollToTop";
 
 export default function Layout() {
-  const [resumeModalOpen, setResumeModalOpen] = useState(false);
   const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] flex flex-col selection:bg-[var(--selection-bg)] selection:text-[var(--selection-text)] relative overflow-x-hidden font-sans">
-      {/* Scroll restoration to top on every route change */}
+    <div className="min-h-screen flex flex-col bg-[var(--bg-primary)] text-[var(--text-primary)] relative">
+      {/* Skip to content link for keyboard & screen-reader users */}
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-[var(--accent)] focus:text-[var(--accent-fg)] focus:text-sm focus:font-medium"
+      >
+        Skip to main content
+      </a>
+
       <ScrollToTop />
+      <Navbar />
 
-      {/* Shared Persistent Sticky Navbar */}
-      <Navbar onOpenResume={() => setResumeModalOpen(true)} />
-
-      {/* Smooth Page Transition Outlet */}
-      <main className="flex-1 w-full overflow-x-hidden bg-[var(--bg-primary)] text-[var(--text-primary)]">
+      <main
+        id="main-content"
+        tabIndex={-1}
+        className="flex-1 w-full pb-20 lg:pb-0 focus:outline-none"
+      >
         <AnimatePresence mode="wait">
           <motion.div
             key={location.pathname}
-            initial={{ opacity: 0, y: 8 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.22, ease: "easeOut" }}
-            className="w-full"
+            transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
           >
-            <Outlet context={{ onOpenResume: () => setResumeModalOpen(true) }} />
+            <Outlet />
           </motion.div>
         </AnimatePresence>
       </main>
 
-      {/* Shared Persistent Footer */}
       <Footer />
-
-      {/* Shared Resume Modal */}
-      <ResumeModal
-        isOpen={resumeModalOpen}
-        onClose={() => setResumeModalOpen(false)}
-      />
+      <MobileBottomNav />
     </div>
   );
 }

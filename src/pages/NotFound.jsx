@@ -1,47 +1,38 @@
 import React from "react";
-import { Link } from "react-router-dom";
-import { Home as HomeIcon, ArrowLeft } from "lucide-react";
-import Button from "../components/common/Button";
+import { ArrowLeft, FolderKanban } from "lucide-react";
+import SeoHead from "../components/common/SeoHead";
+import Container from "../components/ui/Container";
+import Section from "../components/ui/Section";
+import Button from "../components/ui/Button";
 
 export default function NotFound() {
   return (
-    <div className="min-h-[75vh] flex items-center justify-center p-4">
-      <div className="max-w-md w-full bg-[var(--bg-card)] border-2 border-[var(--border-primary)] p-8 text-center space-y-6 shadow-[var(--shadow-offset)]">
-        <div className="inline-flex items-center justify-center w-16 h-16 bg-[var(--text-primary)] text-[var(--text-inverse)] font-mono text-2xl font-bold">
-          404
-        </div>
+    <>
+      <SeoHead
+        title="Page Not Found — Devendra Mukati"
+        description="The page you are looking for does not exist."
+        path="/404"
+      />
 
-        <div className="space-y-2">
-          <span className="font-mono text-xs text-[var(--accent-primary)] font-bold block uppercase tracking-widest">
-            [ ERROR // ROUTE_NOT_FOUND ]
-          </span>
-          <h1 className="font-display text-2xl font-bold text-[var(--text-primary)] tracking-tight">
-            Page Does Not Exist
+      <Section animate={false} className="py-20 sm:py-28">
+        <Container narrow className="text-center space-y-5">
+          <p className="font-mono text-sm font-bold text-[var(--accent)]">404</p>
+          <h1 className="font-display text-3xl sm:text-5xl font-bold text-[var(--text-primary)]">
+            Page Not Found
           </h1>
-          <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed font-sans">
-            The page or route you are looking for has been moved or does not exist in the architecture registry.
+          <p className="text-base text-[var(--text-secondary)] max-w-md mx-auto">
+            The page you requested does not exist or may have been moved.
           </p>
-        </div>
-
-        <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
-          <Button
-            variant="cobalt"
-            size="md"
-            icon={HomeIcon}
-            to="/"
-          >
-            RETURN HOME
-          </Button>
-          <Button
-            variant="secondary"
-            size="md"
-            icon={ArrowLeft}
-            to="/projects"
-          >
-            EXPLORE ARCHIVE
-          </Button>
-        </div>
-      </div>
-    </div>
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <Button to="/" variant="primary" icon={ArrowLeft}>
+              Back to Home
+            </Button>
+            <Button to="/projects" variant="outline" icon={FolderKanban}>
+              View Projects
+            </Button>
+          </div>
+        </Container>
+      </Section>
+    </>
   );
 }

@@ -1,107 +1,226 @@
 import React from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, Layers } from "lucide-react";
-import { projectsData } from "../data/projects";
-import ProjectHero from "../components/project/ProjectHero";
-import ProjectOverview from "../components/project/ProjectOverview";
-import ProjectArchitecture from "../components/project/ProjectArchitecture";
-import ProjectPanelCard from "../components/project/ProjectPanelCard";
-import ProjectContributions from "../components/project/ProjectContributions";
-import ProjectTechStack from "../components/project/ProjectTechStack";
-import ProjectChallenges from "../components/project/ProjectChallenges";
-import ProjectNavigation from "../components/project/ProjectNavigation";
-import Button from "../components/common/Button";
+import { ArrowLeft, ArrowUpRight, CheckCircle2, Image as ImageIcon } from "lucide-react";
+import { GithubIcon } from "../components/common/SocialIcons";
+import SeoHead from "../components/common/SeoHead";
+import Container from "../components/ui/Container";
+import Section from "../components/ui/Section";
+import Card from "../components/ui/Card";
+import Badge from "../components/ui/Badge";
+import Button from "../components/ui/Button";
+import { projectsData } from "../data/portfolio";
 
 export default function ProjectDetailPage() {
   const { slug } = useParams();
-
-  const currentIndex = projectsData.findIndex(
-    (p) => p.slug === slug || p.id === slug
-  );
-  const project = projectsData[currentIndex];
+  const project = projectsData.find((p) => p.slug === slug);
 
   if (!project) {
     return (
-      <div className="min-h-[70vh] flex items-center justify-center p-4">
-        <div className="max-w-md w-full bg-[var(--bg-card)] border-2 border-[var(--border-primary)] p-8 text-center space-y-6 shadow-[var(--shadow-offset)]">
-          <span className="font-mono text-xs text-[var(--accent-primary)] font-bold block uppercase tracking-widest">
-            [ 404 // CASE STUDY NOT FOUND ]
-          </span>
-          <h1 className="font-display text-2xl font-bold text-[var(--text-primary)] tracking-tight">
-            Platform Dossier Missing
-          </h1>
-          <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed font-sans">
-            The platform case study you requested could not be located in the architecture registry.
-          </p>
-          <Button variant="primary" to="/projects" icon={ArrowLeft} className="w-full justify-center">
-            RETURN TO ALL PLATFORMS
-          </Button>
-        </div>
-      </div>
+      <>
+        <SeoHead
+          title="Project Not Found — Devendra Mukati"
+          description="The requested project could not be found."
+          path={`/projects/${slug || ""}`}
+        />
+        <Section animate={false} className="py-20">
+          <Container narrow className="text-center space-y-4">
+            <h1 className="font-display text-3xl font-bold text-[var(--text-primary)]">
+              Project Not Found
+            </h1>
+            <p className="text-[var(--text-secondary)]">
+              That project does not exist or may have moved.
+            </p>
+            <Button to="/projects" variant="primary" icon={ArrowLeft}>
+              Back to Projects
+            </Button>
+          </Container>
+        </Section>
+      </>
     );
   }
 
-  const prevProject = currentIndex > 0 ? projectsData[currentIndex - 1] : null;
-  const nextProject = currentIndex < projectsData.length - 1 ? projectsData[currentIndex + 1] : null;
-
   return (
-    <div className="w-full pb-24">
-      {/* 1. Project Hero */}
-      <ProjectHero project={project} index={`0${currentIndex + 1}`} />
+    <>
+      <SeoHead
+        title={`${project.title} — Devendra Mukati`}
+        description={project.shortDescription}
+        path={`/projects/${project.slug}`}
+      />
 
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 sm:pt-16 space-y-16">
-        {/* 2. Platform Overview */}
-        <ProjectOverview project={project} />
+      <Section animate={false} className="py-12 sm:py-16">
+        <Container narrow>
+          <Link
+            to="/projects"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors mb-6"
+          >
+            <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+            <span>Back to Projects</span>
+          </Link>
 
-        {/* 3. Platform Architecture Diagram & Topology */}
-        <ProjectArchitecture project={project} />
+          {/* Header */}
+          <div className="space-y-4 mb-8">
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge variant="accent">{project.category}</Badge>
+              <Badge variant="neutral">{project.role}</Badge>
+              <span className="font-mono text-xs text-[var(--text-muted)]">
+                {project.duration}
+              </span>
+            </div>
 
-        {/* 4. Dedicated Multi-Panel Breakdown */}
-        {project.panels && project.panels.length > 0 && (
-          <section className="space-y-8">
-            <div className="border-b border-[var(--border-secondary)] pb-3">
-              <div className="flex items-center justify-between">
-                <div>
-                  <span className="font-mono text-xs font-bold text-[var(--accent-primary)] block mb-1">
-                    [ 03 // MULTI-PANEL BREAKDOWN ]
-                  </span>
-                  <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--text-primary)]">
-                    Dedicated Application Portals ({project.panels.length} Panels)
-                  </h2>
-                </div>
-                <span className="hidden sm:inline font-mono text-xs text-[var(--text-muted)] border border-[var(--border-secondary)] px-2.5 py-1 bg-[var(--bg-card)]">
-                  INDEPENDENT CLIENT WEB APPS
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text-primary)]">
+              {project.title}
+            </h1>
+            <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed">
+              {project.shortDescription}
+            </p>
+
+            <div className="flex flex-wrap gap-3 pt-2">
+              {project.liveUrl && (
+                <Button
+                  href={project.liveUrl}
+                  variant="primary"
+                  size="md"
+                  icon={ArrowUpRight}
+                  iconPosition="right"
+                >
+                  Live Demo
+                </Button>
+              )}
+              {project.githubUrl && (
+                <Button
+                  href={project.githubUrl}
+                  variant="outline"
+                  size="md"
+                  icon={GithubIcon}
+                >
+                  View GitHub
+                </Button>
+              )}
+            </div>
+          </div>
+
+          {/* Screenshot */}
+          <div className="mb-10 overflow-hidden rounded-[var(--radius-lg)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)] aspect-[16/9] flex items-center justify-center">
+            {project.screenshot ? (
+              <img
+                src={project.screenshot}
+                alt={`${project.title} screenshot`}
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <div className="flex flex-col items-center gap-2 text-center px-4">
+                <ImageIcon className="w-8 h-8 text-[var(--text-muted)]" aria-hidden="true" />
+                <span className="font-mono text-xs text-[var(--text-muted)]">
+                  [ADD: Project Screenshot — {project.title}]
                 </span>
               </div>
-              <p className="font-sans text-xs sm:text-sm text-[var(--text-secondary)] mt-2">
-                Detailed breakdown of each functional panel engineered for this ecosystem, with live platform links and verified roles.
+            )}
+          </div>
+
+          {/* Problem / Solution / Result */}
+          <div className="space-y-6 mb-10">
+            <Card className="p-6 space-y-2">
+              <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                Problem
+              </h2>
+              <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+                {project.problem}
               </p>
+            </Card>
+
+            <Card className="p-6 space-y-2">
+              <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                Solution
+              </h2>
+              <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+                {project.solution}
+              </p>
+            </Card>
+
+            <Card className="p-6 space-y-2">
+              <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                Result
+              </h2>
+              <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
+                {project.result}
+              </p>
+            </Card>
+          </div>
+
+          {/* Features & Tech Stack */}
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 mb-10">
+            <Card className="md:col-span-7 p-6 space-y-4">
+              <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                Key Features
+              </h2>
+              <ul className="space-y-2.5">
+                {project.features.map((feat) => (
+                  <li
+                    key={feat}
+                    className="flex items-start gap-2.5 text-sm text-[var(--text-secondary)]"
+                  >
+                    <CheckCircle2
+                      className="w-4 h-4 text-[var(--accent)] shrink-0 mt-0.5"
+                      aria-hidden="true"
+                    />
+                    <span>{feat}</span>
+                  </li>
+                ))}
+              </ul>
+            </Card>
+
+            <Card className="md:col-span-5 p-6 space-y-4">
+              <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                Tech Stack
+              </h2>
+              <div className="flex flex-wrap gap-2">
+                {project.technologies.map((tech) => (
+                  <Badge key={tech} variant="neutral">
+                    {tech}
+                  </Badge>
+                ))}
+              </div>
+            </Card>
+          </div>
+
+          {/* Connected Portals */}
+          {project.portals?.length > 0 && (
+            <div className="space-y-4">
+              <h2 className="font-display text-xl font-bold text-[var(--text-primary)]">
+                Platform Portals
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {project.portals.map((portal) => (
+                  <Card key={portal.name} className="p-5 flex flex-col justify-between gap-3">
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-1.5">
+                        <h3 className="font-display text-base font-bold text-[var(--text-primary)]">
+                          {portal.name}
+                        </h3>
+                        <Badge variant={portal.status === "Live" ? "status" : "neutral"}>
+                          {portal.status}
+                        </Badge>
+                      </div>
+                      <p className="text-sm text-[var(--text-secondary)]">
+                        {portal.description}
+                      </p>
+                    </div>
+                    <a
+                      href={portal.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 font-mono text-xs text-[var(--accent)] hover:underline break-all"
+                    >
+                      <span>{portal.url}</span>
+                      <ArrowUpRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    </a>
+                  </Card>
+                ))}
+              </div>
             </div>
-
-            <div className={`grid grid-cols-1 ${project.panels.length >= 3 ? "md:grid-cols-2 lg:grid-cols-3" : "md:grid-cols-2"} gap-6`}>
-              {project.panels.map((panel, pIdx) => (
-                <ProjectPanelCard
-                  key={panel.id}
-                  panel={panel}
-                  index={pIdx + 1}
-                />
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* 5. Role & Technical Contributions */}
-        <ProjectContributions project={project} />
-
-        {/* 6. Technical Stack */}
-        <ProjectTechStack project={project} />
-
-        {/* 7. Engineering Challenges & Solutions */}
-        <ProjectChallenges project={project} />
-
-        {/* 8. Navigation */}
-        <ProjectNavigation prevProject={prevProject} nextProject={nextProject} />
-      </div>
-    </div>
+          )}
+        </Container>
+      </Section>
+    </>
   );
 }

@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useEffect } from "react";
+import { useDispatch, useSelector } from "react-redux";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -15,9 +16,32 @@ import Button from "../components/common/Button";
 import Badge from "../components/common/Badge";
 import CodeWorkspace from "../components/ui/CodeWorkspace";
 import { personalData } from "../data/personal";
+import { siteConfig } from "../data/portfolio";
 import { fadeIn, staggerContainer } from "../animations/variants";
+import { fetchPortfolioStatus } from "../store/slices/statusSlice";
 
 export default function Hero({ onOpenResume }) {
+  const dispatch = useDispatch();
+  const { currentCompany, currentRole, openToWork, openToWorkText, fetched, loading } =
+    useSelector((state) => state.status);
+
+  useEffect(() => {
+    if (!fetched && !loading && siteConfig.apiUrl) {
+      dispatch(fetchPortfolioStatus());
+    }
+  }, [dispatch, fetched, loading]);
+
+  const roleSummary =
+    currentRole && currentCompany
+      ? `${currentRole} @ ${currentCompany}`
+      : currentRole || currentCompany || "";
+
+  const statusText = openToWork
+    ? currentRole && currentCompany && !openToWorkText.includes(currentCompany)
+      ? `${currentRole} @ ${currentCompany} · ${openToWorkText}`
+      : openToWorkText || personalData.status
+    : roleSummary;
+
   const scrollToProjects = (e) => {
     e.preventDefault();
     document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" });
@@ -54,13 +78,19 @@ export default function Hero({ onOpenResume }) {
               variants={fadeIn("down", 0.1)}
               className="flex flex-wrap items-center gap-2 mb-6"
             >
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-mono backdrop-blur-md">
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                </span>
-                <span>{personalData.status}</span>
-              </div>
+              {openToWork ? (
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-300 text-xs font-mono backdrop-blur-md">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+                  </span>
+                  <span>{statusText}</span>
+                </div>
+              ) : roleSummary ? (
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-slate-300 text-xs font-mono">
+                  <span>{roleSummary}</span>
+                </div>
+              ) : null}
 
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-slate-400 text-xs font-mono">
                 <MapPin className="w-3.5 h-3.5 text-sky-400" />

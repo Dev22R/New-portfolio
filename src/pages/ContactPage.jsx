@@ -1,140 +1,132 @@
-import React, { useState } from "react";
-import {
-  Mail,
-  MapPin,
-  Clock,
-  Copy,
-  Check
-} from "lucide-react";
-import { GithubIcon, LinkedinIcon, TwitterIcon } from "../components/common/SocialIcons";
-import PageHeader from "../components/common/PageHeader";
+import React from "react";
+import { Mail, Phone, MapPin, FileText, ArrowUpRight } from "lucide-react";
+import { GithubIcon, LinkedinIcon } from "../components/common/SocialIcons";
+import SeoHead from "../components/common/SeoHead";
+import Container from "../components/ui/Container";
+import Section from "../components/ui/Section";
+import Card from "../components/ui/Card";
+import Button from "../components/ui/Button";
 import ContactForm from "../components/ui/ContactForm";
-import { personalData } from "../data/personal";
+import { personalData } from "../data/portfolio";
 
 export default function ContactPage() {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopyEmail = () => {
-    navigator.clipboard.writeText(personalData.contact.email);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-
   return (
-    <div className="w-full pb-24">
-      <PageHeader
-        index="08"
-        badge="GET IN TOUCH"
-        title="Have an Idea? Let's Build Something Together."
-        subtitle="Open for full-time engineering roles, technical consultations, and high-impact full stack web applications."
+    <>
+      <SeoHead
+        title="Contact — Devendra Mukati"
+        description="Contact Devendra Mukati for Full Stack MERN Developer roles, internships, or freelance web application projects."
+        path="/contact"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          {/* Contact Details & Channels */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[var(--bg-card)] border-2 border-[var(--border-primary)] p-6 sm:p-8 shadow-[var(--shadow-offset)] space-y-6">
-              <div>
-                <span className="font-mono text-xs uppercase tracking-widest text-[var(--accent-primary)] font-bold block mb-2">
-                  [ DIRECT INTAKE CHANNEL ]
-                </span>
-                <h2 className="font-display text-2xl font-bold text-[var(--text-primary)] mb-2">
-                  Let's talk about your next project.
+      <Section animate={false} className="py-12 sm:py-16 lg:py-20">
+        <Container>
+          <div className="max-w-3xl mb-10 space-y-3">
+            <p className="font-mono text-xs uppercase tracking-wider text-[var(--accent)]">
+              Get in Touch
+            </p>
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--text-primary)]">
+              Contact
+            </h1>
+            <p className="text-base sm:text-lg text-[var(--text-secondary)]">
+              {personalData.lookingFor}
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            {/* Direct Contact Details */}
+            <div className="lg:col-span-5 space-y-4">
+              <Card className="p-6 space-y-5">
+                <h2 className="font-display text-lg font-bold text-[var(--text-primary)]">
+                  Direct Channels
                 </h2>
-                <p className="text-sm text-[var(--text-muted)] leading-relaxed font-sans">
-                  Whether you have an open Full Stack role, require an MVP engineered from scratch, or need an existing MERN system scaled, I'd love to connect.
-                </p>
-              </div>
 
-              {/* Email direct copy card */}
-              <div className="p-4 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] flex items-center justify-between gap-3 font-mono">
-                <div className="flex items-center gap-3 overflow-hidden">
-                  <div className="w-8 h-8 bg-[var(--text-primary)] text-[var(--text-inverse)] flex items-center justify-center shrink-0">
-                    <Mail className="w-4 h-4" />
-                  </div>
-                  <div className="overflow-hidden">
-                    <span className="text-[10px] uppercase text-[var(--text-muted)] block">
-                      EMAIL REGISTRY
-                    </span>
-                    <a
-                      href={`mailto:${personalData.contact.email}`}
-                      className="text-xs sm:text-sm font-bold text-[var(--text-primary)] hover:text-[var(--accent-primary)] transition-colors truncate block"
-                    >
-                      {personalData.contact.email}
-                    </a>
-                  </div>
-                </div>
+                <div className="space-y-4 text-sm">
+                  <a
+                    href={`mailto:${personalData.contact.email}`}
+                    className="flex items-start gap-3 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+                  >
+                    <Mail className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="block font-medium text-[var(--text-primary)]">Email</span>
+                      <span className="break-all">{personalData.contact.email}</span>
+                    </div>
+                  </a>
 
-                <button
-                  type="button"
-                  onClick={handleCopyEmail}
-                  className="p-2 border border-[var(--border-primary)] bg-[var(--bg-card)] hover:bg-[var(--text-primary)] hover:text-[var(--text-inverse)] text-[var(--text-primary)] transition-colors cursor-pointer shrink-0 font-mono text-xs"
-                  title="Copy email to clipboard"
-                >
-                  {copied ? (
-                    <Check className="w-4 h-4 text-[var(--accent-primary)]" />
-                  ) : (
-                    <Copy className="w-4 h-4" />
-                  )}
-                </button>
-              </div>
+                  <a
+                    href={`tel:+91${personalData.contact.phone}`}
+                    className="flex items-start gap-3 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+                  >
+                    <Phone className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="block font-medium text-[var(--text-primary)]">Phone</span>
+                      <span>+91 {personalData.contact.phone}</span>
+                    </div>
+                  </a>
 
-              {/* Location & Timezone */}
-              <div className="space-y-2 pt-2 text-xs font-mono text-[var(--text-muted)]">
-                <div className="flex items-center gap-2">
-                  <MapPin className="w-4 h-4 text-[var(--accent-primary)] shrink-0" />
-                  <span>LOCATION: {personalData.contact.locationText}</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-[var(--accent-primary)] shrink-0" />
-                  <span>TIMEZONE: {personalData.contact.workingHours}</span>
-                </div>
-              </div>
-
-              {/* Social Channels */}
-              <div className="pt-4 border-t border-[var(--border-secondary)]">
-                <span className="font-mono text-xs uppercase tracking-wider text-[var(--text-primary)] font-bold block mb-3">
-                  [ VERIFIED PROFILES ]
-                </span>
-                <div className="flex flex-wrap gap-2 font-mono text-xs">
                   <a
                     href={personalData.contact.linkedin}
                     target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-2 px-3 py-2 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] hover:bg-[var(--accent-primary)] hover:text-white transition-all shadow-[var(--shadow-offset-sm)]"
+                    rel="noopener noreferrer"
+                    className="flex items-start gap-3 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
                   >
-                    <LinkedinIcon className="w-3.5 h-3.5" />
-                    <span>LINKEDIN</span>
+                    <LinkedinIcon className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" />
+                    <div className="flex-1">
+                      <span className="inline-flex items-center gap-1 font-medium text-[var(--text-primary)]">
+                        <span>LinkedIn</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </span>
+                      <span className="block text-[var(--text-muted)]">Connect professionally</span>
+                    </div>
                   </a>
+
                   <a
                     href={personalData.contact.github}
                     target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-2 px-3 py-2 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] hover:bg-[var(--accent-primary)] hover:text-white transition-all shadow-[var(--shadow-offset-sm)]"
+                    rel="noopener noreferrer"
+                    className="flex items-start gap-3 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
                   >
-                    <GithubIcon className="w-3.5 h-3.5" />
-                    <span>GITHUB</span>
+                    <GithubIcon className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" />
+                    <div className="flex-1">
+                      <span className="inline-flex items-center gap-1 font-medium text-[var(--text-primary)]">
+                        <span>GitHub</span>
+                        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
+                      </span>
+                      <span className="block text-[var(--text-muted)]">@Dev22R</span>
+                    </div>
                   </a>
-                  {/* <a
-                    href={personalData.contact.twitter}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-2 px-3 py-2 bg-[var(--bg-card-subtle)] border border-[var(--border-primary)] text-[var(--text-primary)] hover:bg-[var(--accent-primary)] hover:text-white transition-all shadow-[var(--shadow-offset-sm)]"
-                  >
-                    <TwitterIcon className="w-3.5 h-3.5" />
-                    <span>X / TWITTER</span>
-                  </a> */}
+
+                  <div className="flex items-start gap-3 text-[var(--text-secondary)]">
+                    <MapPin className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" aria-hidden="true" />
+                    <div>
+                      <span className="block font-medium text-[var(--text-primary)]">Location</span>
+                      <span>
+                        {personalData.location} · {personalData.timezone}
+                      </span>
+                    </div>
+                  </div>
                 </div>
-              </div>
+
+                <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-col sm:flex-row gap-3">
+                  <Button
+                    to="/resume"
+                    variant="outline"
+                    size="md"
+                    icon={FileText}
+                    className="w-full justify-center"
+                  >
+                    View Resume
+                  </Button>
+                </div>
+              </Card>
+            </div>
+
+            {/* Contact Form */}
+            <div className="lg:col-span-7">
+              <ContactForm />
             </div>
           </div>
-
-          {/* Contact Form */}
-          <div className="lg:col-span-7">
-            <ContactForm />
-          </div>
-        </div>
-      </div>
-    </div>
+        </Container>
+      </Section>
+    </>
   );
 }

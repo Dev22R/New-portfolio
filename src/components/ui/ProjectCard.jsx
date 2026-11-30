@@ -1,149 +1,111 @@
 import React from "react";
-import { motion } from "framer-motion";
-import {
-  ExternalLink,
-  Layers,
-  ArrowRight,
-  CheckCircle2
-} from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowUpRight, ArrowRight, Image as ImageIcon } from "lucide-react";
 import { GithubIcon } from "../common/SocialIcons";
-import Button from "../common/Button";
-import Badge from "../common/Badge";
+import Card from "./Card";
+import Badge from "./Badge";
+import Button from "./Button";
 
-export default function ProjectCard({ project, index, onOpenCaseStudy }) {
+/**
+ * Responsive project card for Home and Projects pages.
+ */
+export default function ProjectCard({ project, featured = false }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.6, delay: 0.1 }}
-      className="group relative rounded-2xl bg-slate-900/50 border border-slate-800/80 hover:border-slate-700/80 overflow-hidden transition-all duration-300"
+    <Card
+      as="article"
+      interactive
+      className={`flex flex-col justify-between overflow-hidden p-5 sm:p-6 ${
+        featured ? "lg:col-span-2" : ""
+      }`}
     >
-      <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-between h-full">
-        <div>
-          {/* Top meta tags */}
-          <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-mono font-medium text-sky-400 uppercase tracking-wider">
-                {project.category}
-              </span>
-              <span className="text-slate-600">•</span>
-              <span className="text-xs font-mono text-slate-400">
-                0{index + 1}
+      <div>
+        {/* Screenshot or clean placeholder frame */}
+        <div className="mb-5 overflow-hidden rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)] aspect-[16/9] flex items-center justify-center">
+          {project.screenshot ? (
+            <img
+              src={project.screenshot}
+              alt={`${project.title} interface preview`}
+              loading="lazy"
+              className="h-full w-full object-cover"
+            />
+          ) : (
+            <div className="flex flex-col items-center justify-center gap-2 px-4 text-center">
+              <ImageIcon className="w-6 h-6 text-[var(--text-muted)]" aria-hidden="true" />
+              <span className="font-mono text-xs text-[var(--text-muted)]">
+                [ADD: Project Screenshot — {project.title}]
               </span>
             </div>
-
-            <Badge variant="primary" size="xs">
-              {project.badge}
-            </Badge>
-          </div>
-
-          {/* Project Title */}
-          <h3 className="text-2xl sm:text-3xl font-bold text-white group-hover:text-sky-300 transition-colors mb-3">
-            {project.title}
-          </h3>
-
-          {/* Description */}
-          <p className="text-sm sm:text-base text-slate-300 mb-5 leading-relaxed">
-            {project.description}
-          </p>
-
-          {/* Problem Solved Callout */}
-          <div className="mb-6 p-4 rounded-xl bg-slate-950/70 border border-slate-800/70 text-xs sm:text-sm text-slate-400 leading-relaxed">
-            <span className="text-sky-400 font-mono font-semibold block mb-1 uppercase tracking-wider text-[11px]">
-              Problem Solved:
-            </span>
-            {project.problemSolved}
-          </div>
-
-          {/* Key Features Bullet points */}
-          <div className="mb-6 space-y-2">
-            <span className="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold block mb-2">
-              Key Capabilities:
-            </span>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300">
-              {project.features.slice(0, 4).map((feature, fIdx) => (
-                <li key={fIdx} className="flex items-start gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-sky-400 shrink-0 mt-0.5" />
-                  <span>{feature}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Tech stack chips */}
-          <div className="mb-6">
-            <span className="text-xs font-mono uppercase tracking-wider text-slate-400 font-semibold block mb-2">
-              Built With:
-            </span>
-            <div className="flex flex-wrap gap-1.5">
-              {project.technologies.map((tech) => (
-                <span
-                  key={tech}
-                  className="px-2.5 py-1 rounded-md text-xs font-mono bg-slate-950 border border-slate-800 text-slate-300 hover:border-sky-500/40 hover:text-sky-300 transition-colors"
-                >
-                  {tech}
-                </span>
-              ))}
-            </div>
-          </div>
+          )}
         </div>
 
-        {/* Action Buttons */}
-        <div className="pt-6 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <Button
-              variant="primary"
-              size="sm"
-              icon={ArrowRight}
-              iconPosition="right"
-              onClick={() => onOpenCaseStudy(project)}
-            >
-              Case Study
-            </Button>
-          </div>
+        {/* Category & Role */}
+        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <Badge variant="accent">{project.category}</Badge>
+          <span className="font-mono text-xs text-[var(--text-muted)]">
+            {project.role}
+          </span>
+        </div>
 
-          <div className="flex items-center gap-2">
-            {project.githubUrl && project.githubUrl !== "#" ? (
-              <Button
-                variant="outline"
-                size="sm"
-                icon={GithubIcon}
-                href={project.githubUrl}
-                target="_blank"
-              >
-                Code
-              </Button>
-            ) : (
-              <span
-                className="text-xs font-mono text-slate-500 px-3 py-1.5 rounded-lg border border-slate-800/60 bg-slate-950/40"
-                title="Code repository available on request"
-              >
-                Repo on Request
-              </span>
-            )}
+        {/* Title & Short Description */}
+        <h3 className="font-display text-xl sm:text-2xl font-bold text-[var(--text-primary)] mb-2">
+          <Link
+            to={`/projects/${project.slug}`}
+            className="hover:text-[var(--accent)] transition-colors"
+          >
+            {project.title}
+          </Link>
+        </h3>
+        <p className="text-sm text-[var(--text-secondary)] leading-relaxed mb-4 line-clamp-2">
+          {project.shortDescription}
+        </p>
 
-            {project.liveUrl && project.liveUrl !== "#" ? (
-              <Button
-                variant="secondary"
-                size="sm"
-                icon={ExternalLink}
-                href={project.liveUrl}
-                target="_blank"
-              >
-                Live Demo
-              </Button>
-            ) : (
-              <span
-                className="text-xs font-mono text-slate-500 px-3 py-1.5 rounded-lg border border-slate-800/60 bg-slate-950/40"
-                title="Production deployment accessible via client portal"
-              >
-                Client Internal
-              </span>
-            )}
-          </div>
+        {/* Tech Stack Badges */}
+        <div className="flex flex-wrap gap-1.5 mb-6">
+          {project.technologies.slice(0, 6).map((tech) => (
+            <Badge key={tech} variant="neutral">
+              {tech}
+            </Badge>
+          ))}
         </div>
       </div>
-    </motion.div>
+
+      {/* Actions */}
+      <div className="pt-4 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-2">
+        <Button
+          to={`/projects/${project.slug}`}
+          variant="secondary"
+          size="sm"
+          icon={ArrowRight}
+          iconPosition="right"
+        >
+          Case Study
+        </Button>
+
+        <div className="flex items-center gap-2">
+          {project.liveUrl && (
+            <Button
+              href={project.liveUrl}
+              variant="outline"
+              size="sm"
+              icon={ArrowUpRight}
+              iconPosition="right"
+            >
+              Live Demo
+            </Button>
+          )}
+          {project.githubUrl && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${project.title} GitHub repository`}
+              className="inline-flex items-center justify-center w-9 h-9 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] transition-colors"
+            >
+              <GithubIcon className="w-4 h-4" />
+            </a>
+          )}
+        </div>
+      </div>
+    </Card>
   );
 }

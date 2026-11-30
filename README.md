@@ -1,58 +1,45 @@
-# Devendra Mukati — Full Stack Web Developer & MERN Architect
+# Devendra Mukati — Portfolio
 
-A custom-designed, multi-page personal developer portfolio built for **Devendra Mukati**, Full Stack Web Developer and MERN Architect.
+Personal portfolio website for **Devendra Mukati**, Full Stack Developer (MERN). Built with React 19, Vite, Tailwind CSS v4, Framer Motion, and build-time static prerendering (SSG).
 
-Designed under the creative direction of **ENGINEER'S EDITORIAL**: combining Swiss International Design, modern editorial typography, minimalist architecture, and product engineering aesthetics.
-
----
-
-## 🎨 Creative Direction & Palette
-
-- **Primary Background:** `#F4F2EC` (Warm Paper)
-- **Primary Text:** `#17191C` (Graphite)
-- **Primary Accent:** `#3157D5` (Electric Cobalt)
-- **Secondary Background:** `#D9D6CE` (Warm Stone)
-- **Highlight:** `#B8D96A` (Signal Lime)
-- **Muted Background:** `#E7E9EF` (Cool Mist)
-- **Selective Dark Modules:** `#131518` (IDE & Runtime Terminal)
-
----
-
-## 🔤 Typography
-
-- **Display Headings:** `Space Grotesk` (Geometric Neo-Grotesque)
-- **Body & Prose:** `Inter` (Optimized legibility)
-- **Technical Metadata & Code:** `JetBrains Mono` (Monospace precision)
-
----
-
-## 🧭 Multi-Page Routes
-
-| Route | Page | Description |
-|---|---|---|
-| `/` | **Home** | Asymmetric hero composition with live runtime workspace, technical ticker, selected systems preview, and skills snapshot |
-| `/about` | **About Me** | Engineering manifesto, full narrative, architectural pillars, and delivery philosophy |
-| `/skills` | **Technical Skills** | 2-column Swiss catalog of technical competencies with category filters |
-| `/experience` | **Work Experience** | Chronological record of engineering deliveries, responsibilities, and toolchains |
-| `/projects` | **All Projects** | Complete portfolio catalog with category filters and case study links |
-| `/projects/:slug` | **Case Study** | Architectural deep-dive with multi-tier specifications, deliverables checklist, challenges, and outcomes |
-| `/expertise` | **Engineering Expertise** | 10 full-stack system blueprints (REST, Auth/RBAC, DB Indexing, Webhooks, CI/CD) |
-| `/education` | **Education** | Academic background, CS theory, coursework, and technical milestones |
-| `/github` | **GitHub & Activity** | Commit frequency visualizer map, stack distribution, and featured repositories |
-| `/contact` | **Contact Me** | Intake channel, validated dispatch form, one-click email copy, and verified profiles |
-| `*` | **404 Page** | Swiss 404 error page with quick links back to the portfolio |
-
----
-
-## 💻 Local Development & Build
+## Local Development
 
 ```bash
-# Start local development server
+npm install
 npm run dev
+```
 
-# Build production bundle with code-splitting
+## Production Build (with Asset Generation & SSG Prerendering)
+
+```bash
 npm run build
-
-# Preview production build locally
 npm run preview
 ```
+
+The build runs:
+1. `scripts/generate-assets.mjs` — generates `public/Devendra_Mukati_Resume.pdf`, `public/og-image.png`, and `public/apple-touch-icon.png` from `src/data/portfolio.js`.
+2. `vite build` — builds the client bundle to `dist/`.
+3. `vite build --ssr src/entry-server.jsx --outDir dist-ssr` — builds the SSR bundle.
+4. `scripts/prerender.mjs` — prerenders all routes to static HTML in `dist/` and generates `sitemap.xml` and `robots.txt`.
+
+## Where to Edit Content
+
+All personal info, bio, projects, experience, education, skills, and social links live in a single file:
+
+- `src/data/portfolio.js`
+
+Look for `[ADD: ...]` placeholders in `src/data/portfolio.js` to fill in any missing details.
+
+## Environment Variables
+
+Copy `.env.example` to `.env` (or configure in Vercel Project Settings -> Environment Variables):
+
+- `VITE_SITE_URL` — Canonical site URL (default: `https://devendra-mukati.vercel.app`)
+- `VITE_WEB3FORMS_KEY` — Optional Web3Forms access key for the Contact form (falls back to `mailto:` if unset)
+
+## Deploy to Vercel
+
+1. Push to GitHub and import the repository in Vercel.
+2. Framework Preset: **Vite** (Build Command: `npm run build`, Output Directory: `dist`).
+3. Set `VITE_SITE_URL` and `VITE_WEB3FORMS_KEY` in Vercel Environment Variables.
+4. Deploy. `vercel.json` handles clean fallback routing.
