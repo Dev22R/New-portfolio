@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { ArrowRight, FileText, Mail, MapPin } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../components/common/SocialIcons";
+import { LinkedinIcon } from "../components/common/SocialIcons";
 import SeoHead from "../components/common/SeoHead";
 import Container from "../components/ui/Container";
 import Section from "../components/ui/Section";
@@ -121,15 +121,6 @@ export default function Home() {
 
             {/* Social Links */}
             <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-[var(--border-subtle)]">
-              <a
-                href={personalData.contact.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors min-h-[44px]"
-              >
-                <GithubIcon className="w-4 h-4" />
-                <span>GitHub</span>
-              </a>
               <a
                 href={personalData.contact.linkedin}
                 target="_blank"

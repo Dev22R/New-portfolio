@@ -62,7 +62,6 @@ export const skillCategories = [
     description: "Professional developer toolchain for version control, testing, API documentation, and debugging.",
     skills: [
       { name: "Git", level: "Advanced", focus: "Branching strategies, Rebase, Interactive staging" },
-      { name: "GitHub", level: "Advanced", focus: "Code reviews, PR templates, Issue tracking" },
       { name: "VS Code", level: "Advanced", focus: "Workspace settings, Debugger profiles, Extensions" },
       { name: "Postman", level: "Advanced", focus: "Environment variables, Collection runners, Automated tests" },
       { name: "Swagger / OpenAPI", level: "Proficient", focus: "Interactive documentation, API contracts" },
@@ -76,7 +75,6 @@ export const skillCategories = [
     description: "Practical production deployment, server configuration, and continuous integration workflows.",
     skills: [
       { name: "CI/CD Fundamentals", level: "Proficient", focus: "Automated linting, Test suites, Build checks" },
-      { name: "GitHub Actions", level: "Proficient", focus: "Workflow automation, Deployment triggers, Secrets" },
       { name: "VPS Deployment", level: "Proficient", focus: "Ubuntu servers, Process management with PM2, Firewalls" },
       { name: "Nginx", level: "Proficient", focus: "Reverse proxying, SSL termination, Gzip compression" },
       { name: "Linux Basics", level: "Proficient", focus: "CLI navigation, Permissions, Systemd services" },

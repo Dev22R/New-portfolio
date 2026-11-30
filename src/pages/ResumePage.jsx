@@ -63,15 +63,6 @@ export default function ResumePage() {
                 <span>{personalData.contact.email}</span>
                 <span>·</span>
                 <a
-                  href={personalData.contact.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="underline"
-                >
-                  github.com/Dev22R
-                </a>
-                <span>·</span>
-                <a
                   href={personalData.contact.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"

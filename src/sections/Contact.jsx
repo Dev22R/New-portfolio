@@ -6,7 +6,7 @@ import {
   Check,
   Clock
 } from "lucide-react";
-import { GithubIcon, LinkedinIcon, TwitterIcon } from "../components/common/SocialIcons";
+import { LinkedinIcon, TwitterIcon } from "../components/common/SocialIcons";
 import SectionHeading from "../components/common/SectionHeading";
 import ContactForm from "../components/ui/ContactForm";
 import { personalData } from "../data/personal";
@@ -107,15 +107,6 @@ export default function Contact() {
                   >
                     <LinkedinIcon className="w-4 h-4 text-sky-400" />
                     <span>LinkedIn</span>
-                  </a>
-                  <a
-                    href={personalData.contact.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex items-center gap-2 px-3 py-2 rounded-lg bg-slate-950 border border-slate-800 text-slate-300 hover:text-white hover:border-sky-500/40 text-xs font-mono transition-all"
-                  >
-                    <GithubIcon className="w-4 h-4" />
-                    <span>GitHub</span>
                   </a>
                   <a
                     href={personalData.contact.twitter}

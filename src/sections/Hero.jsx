@@ -11,7 +11,7 @@ import {
   Terminal,
   Code
 } from "lucide-react";
-import { GithubIcon, LinkedinIcon, TwitterIcon } from "../components/common/SocialIcons";
+import { LinkedinIcon, TwitterIcon } from "../components/common/SocialIcons";
 import Button from "../components/common/Button";
 import Badge from "../components/common/Badge";
 import CodeWorkspace from "../components/ui/CodeWorkspace";
@@ -187,15 +187,6 @@ export default function Hero({ onOpenResume }) {
               <span className="text-xs font-mono text-slate-500 uppercase tracking-wider mr-2">
                 Connect:
               </span>
-              <a
-                href={personalData.contact.github}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="GitHub Profile"
-                className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/80 transition-colors"
-              >
-                <GithubIcon className="w-4 h-4" />
-              </a>
               <a
                 href={personalData.contact.linkedin}
                 target="_blank"

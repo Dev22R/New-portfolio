@@ -49,7 +49,7 @@ export const experienceData = [
       "Developed reusable React components following atomic design and modular principles.",
       "Structured centralized application state utilizing Redux Toolkit and Context API.",
       "Created automated Postman test collections to validate API contract compliance and status codes.",
-      "Maintained version control workflows, semantic commit conventions, and peer pull requests on GitHub."
+      "Maintained version control workflows, semantic commit conventions, and peer pull requests with Git."
     ],
     technologies: [
       "JavaScript (ES6+)",
@@ -58,7 +58,7 @@ export const experienceData = [
       "Express.js",
       "HTML5/CSS3",
       "Postman",
-      "GitHub"
+      "Git"
     ],
     contributions: [
       "Engineered multiple complete full-stack prototypes establishing solid foundations in authentication, CRUD operations, and responsive UX."

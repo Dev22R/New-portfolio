@@ -131,11 +131,11 @@ export const expertiseCards = [
     category: "Infrastructure",
     iconName: "CloudCog",
     explanation:
-      "Deploying scalable web applications across VPS environments, configuring Nginx reverse proxies with SSL/TLS certificates, running continuous integration via GitHub Actions, and PM2 process management.",
+      "Deploying scalable web applications across VPS environments, configuring Nginx reverse proxies with SSL/TLS certificates, running continuous integration pipelines, and PM2 process management.",
     keyPoints: [
       "Nginx reverse proxy, gzip, and SSL via Let's Encrypt",
       "PM2 process cluster management and zero-downtime reloads",
-      "GitHub Actions automated lint, test, and build pipelines",
+      "CI/CD automated lint, test, and build pipelines",
       "12-Factor App environment configuration"
     ]
   }

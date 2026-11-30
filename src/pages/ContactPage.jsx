@@ -1,6 +1,6 @@
 import React from "react";
 import { Mail, Phone, MapPin, FileText, ArrowUpRight } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../components/common/SocialIcons";
+import { LinkedinIcon } from "../components/common/SocialIcons";
 import SeoHead from "../components/common/SeoHead";
 import Container from "../components/ui/Container";
 import Section from "../components/ui/Section";
@@ -76,22 +76,6 @@ export default function ContactPage() {
                         <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
                       </span>
                       <span className="block text-[var(--text-muted)]">Connect professionally</span>
-                    </div>
-                  </a>
-
-                  <a
-                    href={personalData.contact.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-start gap-3 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-                  >
-                    <GithubIcon className="w-5 h-5 text-[var(--accent)] shrink-0 mt-0.5" />
-                    <div className="flex-1">
-                      <span className="inline-flex items-center gap-1 font-medium text-[var(--text-primary)]">
-                        <span>GitHub</span>
-                        <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
-                      </span>
-                      <span className="block text-[var(--text-muted)]">@Dev22R</span>
                     </div>
                   </a>
 

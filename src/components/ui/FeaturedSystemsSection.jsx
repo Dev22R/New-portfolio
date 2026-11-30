@@ -13,7 +13,6 @@ import {
   ExternalLink,
   ChevronRight
 } from "lucide-react";
-import { GithubIcon } from "../common/SocialIcons";
 import Button from "../common/Button";
 
 export default function FeaturedSystemsSection({ projects }) {
@@ -198,22 +197,6 @@ export default function FeaturedSystemsSection({ projects }) {
                     >
                       EXPLORE FULL CASE STUDY
                     </Button>
-
-                    {primarySystem.githubUrl && primarySystem.githubUrl !== "#" ? (
-                      <Button
-                        variant="outline"
-                        size="md"
-                        icon={GithubIcon}
-                        href={primarySystem.githubUrl}
-                        target="_blank"
-                      >
-                        CODE
-                      </Button>
-                    ) : (
-                      <span className="font-mono text-xs text-[var(--text-muted)] px-3 py-2 border border-[var(--border-secondary)] bg-[var(--bg-card-subtle)]">
-                        REPO ON REQUEST
-                      </span>
-                    )}
                   </div>
 
                   <Link

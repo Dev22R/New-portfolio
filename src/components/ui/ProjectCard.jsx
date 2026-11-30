@@ -1,10 +1,20 @@
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import { Link } from "react-router-dom";
-import { ArrowUpRight, ArrowRight, Image as ImageIcon } from "lucide-react";
-import { GithubIcon } from "../common/SocialIcons";
+import { ArrowUpRight, ArrowRight } from "lucide-react";
 import Card from "./Card";
 import Badge from "./Badge";
 import Button from "./Button";
+
+const ProjectGallery = lazy(() => import("./ProjectGallery"));
+
+function GalleryFallback() {
+  return (
+    <div
+      aria-hidden="true"
+      className="rounded-[var(--radius-lg)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)]/70 aspect-[16/10] animate-pulse"
+    />
+  );
+}
 
 /**
  * Responsive project card for Home and Projects pages.
@@ -19,23 +29,11 @@ export default function ProjectCard({ project, featured = false }) {
       }`}
     >
       <div>
-        {/* Screenshot or clean placeholder frame */}
-        <div className="mb-5 overflow-hidden rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)] aspect-[16/9] flex items-center justify-center">
-          {project.screenshot ? (
-            <img
-              src={project.screenshot}
-              alt={`${project.title} interface preview`}
-              loading="lazy"
-              className="h-full w-full object-cover"
-            />
-          ) : (
-            <div className="flex flex-col items-center justify-center gap-2 px-4 text-center">
-              <ImageIcon className="w-6 h-6 text-[var(--text-muted)]" aria-hidden="true" />
-              <span className="font-mono text-xs text-[var(--text-muted)]">
-                [ADD: Project Screenshot — {project.title}]
-              </span>
-            </div>
-          )}
+        {/* Screenshot Gallery */}
+        <div className="mb-5">
+          <Suspense fallback={<GalleryFallback />}>
+            <ProjectGallery project={project} compact showThumbnails={featured} />
+          </Suspense>
         </div>
 
         {/* Category & Role */}
@@ -81,8 +79,8 @@ export default function ProjectCard({ project, featured = false }) {
           Case Study
         </Button>
 
-        <div className="flex items-center gap-2">
-          {project.liveUrl && (
+        {project.liveUrl && (
+          <div className="flex items-center gap-2">
             <Button
               href={project.liveUrl}
               variant="outline"
@@ -92,19 +90,8 @@ export default function ProjectCard({ project, featured = false }) {
             >
               Live Demo
             </Button>
-          )}
-          {project.githubUrl && (
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`${project.title} GitHub repository`}
-              className="inline-flex items-center justify-center w-9 h-9 rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-subtle)] transition-colors"
-            >
-              <GithubIcon className="w-4 h-4" />
-            </a>
-          )}
-        </div>
+          </div>
+        )}
       </div>
     </Card>
   );

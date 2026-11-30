@@ -95,7 +95,7 @@ function generateResumePdf() {
   addLine(personalData.name, { font: "F2", size: 20, leading: 24, color: "0.08 0.09 0.11" });
   addLine(personalData.role, { font: "F2", size: 11, leading: 16, color: "0.15 0.29 0.78" });
   addLine(
-    `${personalData.location} | ${personalData.contact.email} | GitHub: github.com/Dev22R | ${personalData.contact.phone}`,
+    `${personalData.location} | ${personalData.contact.email} | ${personalData.contact.phone}`,
     { font: "F1", size: 9, leading: 13, color: "0.35 0.38 0.44" }
   );
   addLine(`LinkedIn: ${personalData.contact.linkedin}`, {

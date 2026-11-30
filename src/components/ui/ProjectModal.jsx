@@ -6,7 +6,6 @@ import {
   Sparkles,
   ShieldCheck
 } from "lucide-react";
-import { GithubIcon } from "../common/SocialIcons";
 import Modal from "../common/Modal";
 import Button from "../common/Button";
 import Badge from "../common/Badge";
@@ -144,22 +143,6 @@ export default function ProjectModal({ project, isOpen, onClose }) {
         {/* Links Footer */}
         <div className="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            {project.githubUrl && project.githubUrl !== "#" ? (
-              <Button
-                variant="outline"
-                size="sm"
-                icon={GithubIcon}
-                href={project.githubUrl}
-                target="_blank"
-              >
-                Source Code
-              </Button>
-            ) : (
-              <span className="text-xs font-mono text-slate-500">
-                Repository access available upon request
-              </span>
-            )}
-
             {project.liveUrl && project.liveUrl !== "#" && (
               <Button
                 variant="primary"

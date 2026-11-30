@@ -63,7 +63,6 @@ export const personalData = {
   contact: {
     email: "devendramukati63425@gmail.com",
     phone: "6268443063",
-    github: "https://github.com/Dev22R",
     linkedin: "https://www.linkedin.com/in/devendra-mukati-b4900b324/",
     twitter: "https://x.com/devendramukati"
   }
@@ -80,6 +79,35 @@ export const projectsData = [
     shortDescription:
       "Property rental platform with a public user website, an admin panel, and a permission-based sub-admin panel secured with JWT authentication.",
     screenshot: "", // [ADD: Screenshot image path for Gharzo-Reality]
+    imageFolder: "gharzo",
+    loginOnly: false,
+    imageOrder: [
+      "Screenshot 2026-11-30 163321.png",
+      "Screenshot 2026-11-30 163438.png",
+      "Screenshot 2026-11-30 163504.png",
+      "Screenshot 2026-11-30 163522.png",
+      "Screenshot 2026-11-30 163552.png",
+      "Screenshot 2026-11-30 163650.png",
+      "Screenshot 2026-11-30 163837.png",
+      "Screenshot 2026-11-30 163844.png",
+      "Screenshot 2026-11-30 163732.png",
+      "Screenshot 2026-11-30 163759.png"
+    ],
+    imageOrientations: {
+      "Screenshot 2026-11-30 163844.png": "desktop"
+    },
+    imageAlt: {
+      "Screenshot 2026-11-30 163321.png": "Gharzo Reality - homepage hero and property search bar, desktop view",
+      "Screenshot 2026-11-30 163438.png": "Gharzo Reality - smart property search and mobile app showcase banner, desktop view",
+      "Screenshot 2026-11-30 163504.png": "Gharzo Reality - featured residential projects carousel, desktop view",
+      "Screenshot 2026-11-30 163522.png": "Gharzo Reality - property inquiry lead capture form, desktop view",
+      "Screenshot 2026-11-30 163552.png": "Gharzo Reality - phone number login modal, desktop view",
+      "Screenshot 2026-11-30 163650.png": "Gharzo Reality - multi-step post property details form, desktop view",
+      "Screenshot 2026-11-30 163732.png": "Gharzo Reality - Admin and Subadmin workspace sign-in screen, desktop view",
+      "Screenshot 2026-11-30 163759.png": "Gharzo Reality - GharZo workspace authentication card, desktop view",
+      "Screenshot 2026-11-30 163837.png": "Gharzo Reality - franchise partner landing banner, desktop view",
+      "Screenshot 2026-11-30 163844.png": "Gharzo Reality - franchise information request form, desktop view"
+    },
     problem:
       "Renters needed fast property discovery and filtering, while administrators and sub-admins required separate operational panels with strict permission-based access control.",
     solution:
@@ -120,8 +148,7 @@ export const projectsData = [
         description: "Permission-based operational panel with granular access controls."
       }
     ],
-    liveUrl: "https://gharzo-reality.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://gharzo-reality.com"
   },
   {
     id: "agriebook-hub",
@@ -133,6 +160,38 @@ export const projectsData = [
     shortDescription:
       "Farmer-focused digital platform spanning four panels — user, admin, sub-admin, and a dedicated sales web app — with GenAI-powered API workflows.",
     screenshot: "", // [ADD: Screenshot image path for Agriebookhub]
+    imageFolder: "agriebook",
+    loginOnly: false,
+    imageOrder: [
+      "Screenshot 2026-11-30 163858.png",
+      "Screenshot 2026-11-30 163911.png",
+      "Screenshot 2026-11-30 163924.png",
+      "Screenshot 2026-11-30 163949.png",
+      "Screenshot 2026-11-30 164028.png",
+      "Screenshot 2026-11-30 164103.png",
+      "Screenshot 2026-11-30 164119.png",
+      "Screenshot 2026-11-30 164132.png",
+      "Screenshot 2026-11-30 164150.png",
+      "Screenshot 2026-11-30 164224.png",
+      "Screenshot 2026-11-30 164243.png",
+      "Screenshot 2026-11-30 164305.png",
+      "Screenshot 2026-11-30 164319.png"
+    ],
+    imageAlt: {
+      "Screenshot 2026-11-30 163858.png": "AgriEbook Hub - public landing page hero section, desktop view",
+      "Screenshot 2026-11-30 163911.png": "AgriEbook Hub - AI Crop Doctor smart diagnosis feature preview, desktop view",
+      "Screenshot 2026-11-30 163924.png": "AgriEbook Hub - farmer and expert OTP sign-in page, desktop view",
+      "Screenshot 2026-11-30 163949.png": "AgriEbook Hub - authenticated farmer portal home dashboard, desktop view",
+      "Screenshot 2026-11-30 164028.png": "AgriEbook Hub - Krishi AI Crop Doctor image upload diagnosis page, desktop view",
+      "Screenshot 2026-11-30 164103.png": "AgriEbook Hub - field weather forecast and air quality dashboard, desktop view",
+      "Screenshot 2026-11-30 164119.png": "AgriEbook Hub - multilingual agricultural e-books catalog, desktop view",
+      "Screenshot 2026-11-30 164132.png": "AgriEbook Hub - embedded PDF e-book reader with page controls, desktop view",
+      "Screenshot 2026-11-30 164150.png": "AgriEbook Hub - educational farming video player and discussion board, desktop view",
+      "Screenshot 2026-11-30 164224.png": "AgriEbook Hub - farmer community channels and live chat dashboard, desktop view",
+      "Screenshot 2026-11-30 164243.png": "AgriEbook Hub - Admin portal login screen, desktop view",
+      "Screenshot 2026-11-30 164305.png": "AgriEbook Hub - Subadmin portal login screen, desktop view",
+      "Screenshot 2026-11-30 164319.png": "AgriEbook Hub - Sales Executive portal login screen, desktop view"
+    },
     problem:
       "Farmers needed accessible digital learning resources and expert services, while internal admin, sub-admin, and sales teams required dedicated, role-tailored workflows.",
     solution:
@@ -180,8 +239,7 @@ export const projectsData = [
         description: "Dedicated web app for the sales team to manage leads and operations."
       }
     ],
-    liveUrl: "https://agriebookhub.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://agriebookhub.com"
   },
   {
     id: "campuscloud360",
@@ -193,6 +251,13 @@ export const projectsData = [
     shortDescription:
       "Complete educational SaaS platform with dedicated Account, Sports, and Library department panels built across frontend and backend.",
     screenshot: "", // [ADD: Screenshot image path for CampusCloud 360]
+    imageFolder: "campus/account",
+    loginOnly: true,
+    allowedImages: ["Screenshot 2026-11-30 165212.png"],
+    imageOrder: ["Screenshot 2026-11-30 165212.png"],
+    imageAlt: {
+      "Screenshot 2026-11-30 165212.png": "CampusCloud 360 - Account Admin portal login screen, desktop view"
+    },
     problem:
       "Academic institutions needed separate, purpose-built panels for finance, athletics, and library staff instead of a single overcrowded admin interface.",
     solution:
@@ -232,8 +297,7 @@ export const projectsData = [
         description: "Day-to-day library cataloging and circulation operations."
       }
     ],
-    liveUrl: "https://account.campuscloud360.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://account.campuscloud360.com"
   },
   {
     id: "immpact-tech",
@@ -245,6 +309,26 @@ export const projectsData = [
     shortDescription:
       "Mobile-responsive sales panel and backend REST APIs powering referral tracking, incentive records, and transaction data.",
     screenshot: "", // [ADD: Screenshot image path for Immpact.tech]
+    imageFolder: "immpact",
+    loginOnly: false,
+    imageOrder: [
+      "Screenshot 2026-11-30 164745.png",
+      "Screenshot 2026-11-30 164759.png",
+      "Screenshot 2026-11-30 164914.png",
+      "Screenshot 2026-11-30 164947.png",
+      "Screenshot 2026-11-30 165006.png",
+      "Screenshot 2026-11-30 165053.png",
+      "Screenshot 2026-11-30 165106.png"
+    ],
+    imageAlt: {
+      "Screenshot 2026-11-30 164745.png": "Immpact.tech - Sales Executive portal login screen, desktop view",
+      "Screenshot 2026-11-30 164759.png": "Immpact.tech - Sales Executive onboarding application form, desktop view",
+      "Screenshot 2026-11-30 164914.png": "Immpact.tech - My Referrals dashboard and daily commission calculator, desktop view",
+      "Screenshot 2026-11-30 164947.png": "Immpact.tech - sales targets and performance progress dashboard, desktop view",
+      "Screenshot 2026-11-30 165006.png": "Immpact.tech - assigned sales tasks and deliverables tracker, desktop view",
+      "Screenshot 2026-11-30 165053.png": "Immpact.tech - rewards balance and referral credentials view, desktop view",
+      "Screenshot 2026-11-30 165106.png": "Immpact.tech - real-time sales notifications center, desktop view"
+    },
     problem:
       "The sales team needed a responsive, reliable portal to track referrals, incentives, and transactions in real time across mobile and desktop devices.",
     solution:
@@ -272,8 +356,7 @@ export const projectsData = [
         description: "Mobile-responsive sales portal for referrals, incentives, and transactions."
       }
     ],
-    liveUrl: "https://sales.immpact.tech",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://sales.immpact.tech"
   }
 ];
 
@@ -396,7 +479,6 @@ export const skillCategories = [
     description: "Version control, API testing, UI collaboration, and code quality tooling.",
     skills: [
       "Git",
-      "GitHub",
       "GitLab",
       "Postman",
       "VS Code",

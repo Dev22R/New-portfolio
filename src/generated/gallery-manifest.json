@@ -1,0 +1,975 @@
+{
+  "gharzo-reality": {
+    "id": "gharzo-reality",
+    "imageFolder": "gharzo",
+    "loginOnly": false,
+    "slides": [
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163321",
+        "fileName": "Screenshot 2026-11-30 163321.png",
+        "slug": "screenshot-2026-11-30-163321",
+        "alt": "Gharzo Reality - homepage hero and property search bar, desktop view",
+        "orientation": "desktop",
+        "width": 1896,
+        "height": 907,
+        "blurDataUrl": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQAwCdASoYAAsALrV2u12jqampiYC0SgCdAEOIYAB2JJLoAAD7I8v8nkxMe5qsmdqit5+U/jgk8jkTrP4VTK3zv/XbykWHgAWwrtjGuTpu22qLq6cLL4wg+4NJny6wZNIVoehnZlE53gATOSU7+SxqTulUYhQgkemxHuAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1024w.webp 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1024w.avif 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 306,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 490,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 765,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1600w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163321-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163438",
+        "fileName": "Screenshot 2026-11-30 163438.png",
+        "slug": "screenshot-2026-11-30-163438",
+        "alt": "Gharzo Reality - smart property search and mobile app showcase banner, desktop view",
+        "orientation": "desktop",
+        "width": 1871,
+        "height": 900,
+        "blurDataUrl": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBACdASoYAAwAPu1orU2ppqSiMAgBMB2JYgC7AB8xPxjBPGY+Jal8BgAA/vAXcn5k40hYpypvC/f4pi4Yo2ep/Idu+IUiAnTMvlpcBCLH7NNnY2hpKOyLBP45Xu0UL06xZxCxr96OvaF/fJ74/51VWM1f+YXRUrgm6bijHP8enB0FSnbCdOFBP7i8QsXf2lK0QAAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1024w.webp 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1024w.avif 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 308,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 493,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 770,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1600w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163438-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163504",
+        "fileName": "Screenshot 2026-11-30 163504.png",
+        "slug": "screenshot-2026-11-30-163504",
+        "alt": "Gharzo Reality - featured residential projects carousel, desktop view",
+        "orientation": "desktop",
+        "width": 1876,
+        "height": 906,
+        "blurDataUrl": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAAwAPu1iqU2ppaQiMAgBMB2JZgCdMoADTrGCSsWx+3wEQAD+J70dYc9SjGDyypbalzEKyUcuxxH2rNXDP0zOh77sa+NeQfPHOgO5JR5GOheJzM6nq637prtgAaVfUNbFmpto5ch69yhDfwJF693C0anL5TQ+8C6OLO2jfwAAAA==",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1024w.webp 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1024w.avif 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 309,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 495,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 773,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1600w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163504-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163522",
+        "fileName": "Screenshot 2026-11-30 163522.png",
+        "slug": "screenshot-2026-11-30-163522",
+        "alt": "Gharzo Reality - property inquiry lead capture form, desktop view",
+        "orientation": "desktop",
+        "width": 1873,
+        "height": 902,
+        "blurDataUrl": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwBACdASoYAAwAPu1orU2ppqSiMAgBMB2JbACdMoRwFf/gPI54QR6GAtFRefqgAP4nvR1WHbosueu2SJy/efpr4/9BEOaA7sizZ3cC/uv0KzvFIbAcl/+mirKiDiaAumrXcL3nglPb9SCcG667Ra0nL1vi9WrdOWQgsXAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1024w.webp 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1024w.avif 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 308,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 493,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 771,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1600w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163522-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163552",
+        "fileName": "Screenshot 2026-11-30 163552.png",
+        "slug": "screenshot-2026-11-30-163552",
+        "alt": "Gharzo Reality - phone number login modal, desktop view",
+        "orientation": "desktop",
+        "width": 1571,
+        "height": 828,
+        "blurDataUrl": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoYAA0APu1kqU4ppaOiMAgBMB2JQBOkCYhXK60Vzyup9yKtdXAA/vHghV5zA2V6jhAaeW3vYG/d1FN6rHOvKjKY8mYTtolWGwByWhKLirjecD22Z+J5veQfNTMv8htCFtCBSZ7qG1ywAAAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-1024w.webp 1024w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-1024w.avif 1024w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 337,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 540,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163552-1024w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163650",
+        "fileName": "Screenshot 2026-11-30 163650.png",
+        "slug": "screenshot-2026-11-30-163650",
+        "alt": "Gharzo Reality - multi-step post property details form, desktop view",
+        "orientation": "desktop",
+        "width": 1906,
+        "height": 896,
+        "blurDataUrl": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAwCdASoYAAsAPu1krU6ppaSiMAgBMB2JZQABNMCaFxYAAP76Yu5MCMKVT+7GMKH+LJGaZSDvbImB0dc15bULF9yqAA==",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1024w.webp 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1024w.avif 1024w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 301,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 481,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 752,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1600w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163650-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163837",
+        "fileName": "Screenshot 2026-11-30 163837.png",
+        "slug": "screenshot-2026-11-30-163837",
+        "alt": "Gharzo Reality - franchise partner landing banner, desktop view",
+        "orientation": "desktop",
+        "width": 857,
+        "height": 516,
+        "blurDataUrl": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoYAA4APu1iqk2ppaQiMAgBMB2JYwC7MoADTt1BU5ph/9jMfgAA/VPPow5bECB0KDaYPFwNv5ZuxjTwOvSbvp+/29iJU8OUY28BfhQ/oG/vkaNYUbHF0jHqaUCg/OZIGRe3Jykw+Sd7pW+EJKiECylqKqJQAYRQO8wAAA==",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163837-640w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163837-640w.webp 640w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163837-640w.avif 640w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 385,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163837-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163837-640w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163844",
+        "fileName": "Screenshot 2026-11-30 163844.png",
+        "slug": "screenshot-2026-11-30-163844",
+        "alt": "Gharzo Reality - franchise information request form, desktop view",
+        "orientation": "desktop",
+        "width": 643,
+        "height": 736,
+        "blurDataUrl": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQBACdASoYABsAPt1ao02opSMiN/qoARAbiWMAUwATkOj+pcYvHDBa/h4oAP737zzZIUeITn8Xz0uKGLthWh5ZwSL7N6dcTy9axBsBAvY7BVgVGqHDEJ+CcKHpv/GzVjDwAAAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163844-640w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163844-640w.webp 640w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163844-640w.avif 640w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 733,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163844-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163844-640w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163732",
+        "fileName": "Screenshot 2026-11-30 163732.png",
+        "slug": "screenshot-2026-11-30-163732",
+        "alt": "Gharzo Reality - Admin and Subadmin workspace sign-in screen, desktop view",
+        "orientation": "desktop",
+        "width": 1548,
+        "height": 817,
+        "blurDataUrl": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdABuCX6fnBiHBSNoAAPpm7ZLJFfM+koH7u5TeCm6cLF569tmJCNeGA1k6XuEzIIAVxbwChBBV4x5uK//D4S7vlnvucvoqiPpK9T0V1RP0MEAAAA==",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-1024w.webp 1024w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-1024w.avif 1024w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 338,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 540,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163732-1024w.avif"
+          }
+        ]
+      },
+      {
+        "id": "gharzo-reality-screenshot-2026-11-30-163759",
+        "fileName": "Screenshot 2026-11-30 163759.png",
+        "slug": "screenshot-2026-11-30-163759",
+        "alt": "Gharzo Reality - GharZo workspace authentication card, desktop view",
+        "orientation": "desktop",
+        "width": 1486,
+        "height": 836,
+        "blurDataUrl": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JbACdAB6DcEjvmfPm4gGMAAD6cOGAMzqjjXn22xMhxCnGRk4irzmix/MUyyy/nheWC6Gsm4ikqBxCnaxJoxlz/754m/AFidn0vLMNX/E0YN6tFbU0/AAA",
+        "src": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-1024w.webp",
+        "srcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-640w.webp 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-1024w.webp 1024w",
+        "avifSrcSet": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-640w.avif 640w, /optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-1024w.avif 1024w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 360,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-640w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 576,
+            "webp": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-1024w.webp",
+            "avif": "/optimized-projects/gharzo-reality/screenshot-2026-11-30-163759-1024w.avif"
+          }
+        ]
+      }
+    ]
+  },
+  "agriebook-hub": {
+    "id": "agriebook-hub",
+    "imageFolder": "agriebook",
+    "loginOnly": false,
+    "slides": [
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-163858",
+        "fileName": "Screenshot 2026-11-30 163858.png",
+        "slug": "screenshot-2026-11-30-163858",
+        "alt": "AgriEbook Hub - public landing page hero section, desktop view",
+        "orientation": "desktop",
+        "width": 1883,
+        "height": 837,
+        "blurDataUrl": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoYAAsAPu1kqU2ppaQiMAgBMB2JbAAAWqBUYn+UZ+5ZUI7gAP7t4AgU1FzbXhPaV4QwXCZGZ6CP7Vay2kKky8areSAh8MWSp4qaldWyO3b2PSqnkAlODb7UgY0I5MHPj+oQCDaLRmmyT+Oqasb/at8KqtUzg84BNpbAE83UwNjg3X4NQ/cAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 284,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 455,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 711,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163858-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-163911",
+        "fileName": "Screenshot 2026-11-30 163911.png",
+        "slug": "screenshot-2026-11-30-163911",
+        "alt": "AgriEbook Hub - AI Crop Doctor smart diagnosis feature preview, desktop view",
+        "orientation": "desktop",
+        "width": 1832,
+        "height": 893,
+        "blurDataUrl": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAwCdASoYAAwAPu1iqU2ppaOiMAgBMB2JZQAAUvReIhbR6O+eEgAA/uuL8MqJZEJTPKmJ+y7d9JbjMeYlYLYuzCVnjwmHKKnP170Dbzl/yj2pyBrf857Vnj0/BDCoVir8u1p+x6g6xwAA",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 312,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 499,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 780,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163911-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-163924",
+        "fileName": "Screenshot 2026-11-30 163924.png",
+        "slug": "screenshot-2026-11-30-163924",
+        "alt": "AgriEbook Hub - farmer and expert OTP sign-in page, desktop view",
+        "orientation": "desktop",
+        "width": 1858,
+        "height": 867,
+        "blurDataUrl": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JQBOmUABlW/yRIVRP4k+5QAAA/s25ZfvS3EHY/BLHyxebzfCOqNAYT6OKyLQfOPXcMkaBA4KeMeLX30Cj3dH+VwlvTdDV1qZsSCIM66e9tQFWegIjtkwLsODytGe/9wAAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 299,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 478,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 747,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163924-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-163949",
+        "fileName": "Screenshot 2026-11-30 163949.png",
+        "slug": "screenshot-2026-11-30-163949",
+        "alt": "AgriEbook Hub - authenticated farmer portal home dashboard, desktop view",
+        "orientation": "desktop",
+        "width": 1882,
+        "height": 893,
+        "blurDataUrl": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JaACdACHZ3pepUSdzjc0AAP2qGm5aTPkeio18EXuCymEtgPMP4gKYLsYouHT8EidMOk6BipvGl/R/YR+seJAb2TxtOWD9go9CQx4N4ZTToEAq4T/l4Dyr3YW7/e6PXPgrX+DwPxrt1gcUmz0AAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 304,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 486,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 759,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-163949-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164028",
+        "fileName": "Screenshot 2026-11-30 164028.png",
+        "slug": "screenshot-2026-11-30-164028",
+        "alt": "AgriEbook Hub - Krishi AI Crop Doctor image upload diagnosis page, desktop view",
+        "orientation": "desktop",
+        "width": 1857,
+        "height": 892,
+        "blurDataUrl": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABwAwCdASoYAAwAPu1iqU2ppaQiMAgBMB2JZQDImCHfsU8vSMAA/u/YxUelJfBJnshRaS7VF4w8jeqho1L/IUlqVlfsbCD5a/KtpQsvlCKnIvfbVRT3MAtoEJwAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 307,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 492,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 769,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164028-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164103",
+        "fileName": "Screenshot 2026-11-30 164103.png",
+        "slug": "screenshot-2026-11-30-164103",
+        "alt": "AgriEbook Hub - field weather forecast and air quality dashboard, desktop view",
+        "orientation": "desktop",
+        "width": 1865,
+        "height": 873,
+        "blurDataUrl": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYAAsAPu1mqk4ppaOiMAgBMB2JZgCdACKe6oMKZXvY2RPTAAD+8eAiwccOxAvbI1zLJhNnFuvPHxt/NZ6UPutvoXlcTd0QLPwMm7lb7uciwG3yJgyBiO65hbDvTy0YNOpMIpL24iB4D/XPsBISYaspqgAAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 300,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 479,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 749,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164103-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164119",
+        "fileName": "Screenshot 2026-11-30 164119.png",
+        "slug": "screenshot-2026-11-30-164119",
+        "alt": "AgriEbook Hub - multilingual agricultural e-books catalog, desktop view",
+        "orientation": "desktop",
+        "width": 1856,
+        "height": 921,
+        "blurDataUrl": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoYAAwAPu1iqU2ppaQiMAgBMB2JZQDImywBs/vSp5NBXDnAAP7tiioP39QXXJZzDMHNfMpTAQIYlyfr+SQSJdfFnJhiiDtuo7CuSj7BBKpVsDCIhraaI/fEwvgGUYa9+YQXIjaqverJYDwKmAea15HX4Izn6wfdKzOSAeGAAAA=",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 318,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 508,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 794,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164119-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164132",
+        "fileName": "Screenshot 2026-11-30 164132.png",
+        "slug": "screenshot-2026-11-30-164132",
+        "alt": "AgriEbook Hub - embedded PDF e-book reader with page controls, desktop view",
+        "orientation": "desktop",
+        "width": 1876,
+        "height": 902,
+        "blurDataUrl": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQAwCdASoYAAwAPu1iqk4ppaQiMAgBMB2JZQC7ACFmIS/qpYt3gAAA/uGa/1RspHF/MtFALSuuG529oXNA8wZ3/EwFkCb75T1w7OD8oi2FTSR4qKSTFu0TT8Q7b8zvGDH0F/BMpXsS5rfWoVdU6q8RGt/dg6EDfWPvCC0G3BX5tDAA",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 308,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 492,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 769,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164132-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164150",
+        "fileName": "Screenshot 2026-11-30 164150.png",
+        "slug": "screenshot-2026-11-30-164150",
+        "alt": "AgriEbook Hub - educational farming video player and discussion board, desktop view",
+        "orientation": "desktop",
+        "width": 1877,
+        "height": 896,
+        "blurDataUrl": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JYwC+SB6Pcf7FK4AA9rpKq5i2sM3YigIJucYwSQ5/+9yM+vMtysQH/JjnOZGyAJDbsJznbekJ61spY2YdEqTKUFpK/XXtOzoAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 306,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 489,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 764,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164150-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164224",
+        "fileName": "Screenshot 2026-11-30 164224.png",
+        "slug": "screenshot-2026-11-30-164224",
+        "alt": "AgriEbook Hub - farmer community channels and live chat dashboard, desktop view",
+        "orientation": "desktop",
+        "width": 1886,
+        "height": 883,
+        "blurDataUrl": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAgCdASoYAAsAPu1iqU2ppaOiMAgBMB2JaQAAeyAA/vBnmxhCp1y+sEj5nDiEuu6y8zK7HYgXXu/n8mfgi91gAAA=",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1024w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-640w.webp 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1024w.webp 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-640w.avif 640w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1024w.avif 1024w, /optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 300,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 479,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1024w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 749,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1600w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164224-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164243",
+        "fileName": "Screenshot 2026-11-30 164243.png",
+        "slug": "screenshot-2026-11-30-164243",
+        "alt": "AgriEbook Hub - Admin portal login screen, desktop view",
+        "orientation": "desktop",
+        "width": 980,
+        "height": 781,
+        "blurDataUrl": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABMAPu1oq0+ppiOiKA1RMB2JZgDOOEXgUCLHQGWGGA8uAAD+9+g517oBRpt10PIE7cCTauq2C+l+UYvskC9OkpXyS4aT3WtgPmf+wqBq/eJF4JtMy7jlGIvwAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164243-640w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164243-640w.webp 640w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164243-640w.avif 640w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 510,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164243-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164243-640w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164305",
+        "fileName": "Screenshot 2026-11-30 164305.png",
+        "slug": "screenshot-2026-11-30-164305",
+        "alt": "AgriEbook Hub - Subadmin portal login screen, desktop view",
+        "orientation": "desktop",
+        "width": 886,
+        "height": 782,
+        "blurDataUrl": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYABUAPu1qrlAppiQiqAqpMB2JbAC+SA9ogmVvTvZUUeYbVOAAAP7ze30WnwdOd8gr2L8SlYTBHOrB+exr3IKkYOS81AFUlbb0QcQI93uxkCwl5Vld8peO/RCvv/BPB1fFDpr24adpb9zc+7yYPTVSxJi7jwOhvju+IUy3RB0mXWah8rKgj48YXfrAAA==",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164305-640w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164305-640w.webp 640w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164305-640w.avif 640w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 565,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164305-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164305-640w.avif"
+          }
+        ]
+      },
+      {
+        "id": "agriebook-hub-screenshot-2026-11-30-164319",
+        "fileName": "Screenshot 2026-11-30 164319.png",
+        "slug": "screenshot-2026-11-30-164319",
+        "alt": "AgriEbook Hub - Sales Executive portal login screen, desktop view",
+        "orientation": "desktop",
+        "width": 1020,
+        "height": 841,
+        "blurDataUrl": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoYABQAPu1iq0+ppSOiMBgIATAdiWUAAC51jAkZu5kTAAD+8dBtUammDulVRAd4djkYDF6pOXvHZHbb8vO6v6pu7CZZAAAA",
+        "src": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164319-640w.webp",
+        "srcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164319-640w.webp 640w",
+        "avifSrcSet": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164319-640w.avif 640w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 528,
+            "webp": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164319-640w.webp",
+            "avif": "/optimized-projects/agriebook-hub/screenshot-2026-11-30-164319-640w.avif"
+          }
+        ]
+      }
+    ]
+  },
+  "campuscloud360": {
+    "id": "campuscloud360",
+    "imageFolder": "campus/account",
+    "loginOnly": true,
+    "slides": [
+      {
+        "id": "campuscloud360-screenshot-2026-11-30-165212",
+        "fileName": "Screenshot 2026-11-30 165212.png",
+        "slug": "screenshot-2026-11-30-165212",
+        "alt": "CampusCloud 360 - Account Admin portal login screen, desktop view",
+        "orientation": "desktop",
+        "width": 1818,
+        "height": 845,
+        "blurDataUrl": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JZgCw7BdJwZGYcljkNAAA/svrKOZip7Qy5T8X5noYQHqaqy8rUEhcdKqhI/5yOXeFGHKeRl7y/xOqV5zBWMc3SRjgkTS1jErJOyinTVM984yE6KmIpnyFbwAAAA==",
+        "src": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1024w.webp",
+        "srcSet": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-640w.webp 640w, /optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1024w.webp 1024w, /optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-640w.avif 640w, /optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1024w.avif 1024w, /optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 297,
+            "webp": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-640w.webp",
+            "avif": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 476,
+            "webp": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1024w.webp",
+            "avif": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 744,
+            "webp": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1600w.webp",
+            "avif": "/optimized-projects/campuscloud360/screenshot-2026-11-30-165212-1600w.avif"
+          }
+        ]
+      }
+    ]
+  },
+  "immpact-tech": {
+    "id": "immpact-tech",
+    "imageFolder": "immpact",
+    "loginOnly": false,
+    "slides": [
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-164745",
+        "fileName": "Screenshot 2026-11-30 164745.png",
+        "slug": "screenshot-2026-11-30-164745",
+        "alt": "Immpact.tech - Sales Executive portal login screen, desktop view",
+        "orientation": "desktop",
+        "width": 1732,
+        "height": 847,
+        "blurDataUrl": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoYAAwAPu1iqU2ppaOiMAgBMB2JQAAL3qoR85I/9HBoAAD98DCPOeqFijXe1yVDjFyRgnqsmKzX25koB/DAvTYV0Q87VjvT3uAB/eyEzuNCwXNLV33vvcLfwktwR63KTgGgHMAA",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 313,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 501,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 782,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164745-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-164759",
+        "fileName": "Screenshot 2026-11-30 164759.png",
+        "slug": "screenshot-2026-11-30-164759",
+        "alt": "Immpact.tech - Sales Executive onboarding application form, desktop view",
+        "orientation": "desktop",
+        "width": 1722,
+        "height": 812,
+        "blurDataUrl": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JQAAKKdPYE/5fI1ewAAD5TnLQXoDkgqDf+YV07r6ltmTHhcrmiW2g/C+ajMgKyqv+kbUSmrcUcwFmxWyZFGeQPmlMZrZBtV12pqd+n/hLRHAAAAA=",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 302,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 483,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 754,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164759-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-164914",
+        "fileName": "Screenshot 2026-11-30 164914.png",
+        "slug": "screenshot-2026-11-30-164914",
+        "alt": "Immpact.tech - My Referrals dashboard and daily commission calculator, desktop view",
+        "orientation": "desktop",
+        "width": 1887,
+        "height": 906,
+        "blurDataUrl": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAwAPu1iqU2ppaQiMAgBMB2JZwDH5CKVVUw6tA69AAAA/t/3O5sKWPbW0hN/0cFYlz0IWwt8TUQ13RIZORLBf74HiWPhhbOAAA==",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 307,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 492,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 768,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164914-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-164947",
+        "fileName": "Screenshot 2026-11-30 164947.png",
+        "slug": "screenshot-2026-11-30-164947",
+        "alt": "Immpact.tech - sales targets and performance progress dashboard, desktop view",
+        "orientation": "desktop",
+        "width": 1888,
+        "height": 911,
+        "blurDataUrl": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoYAAwAPu1iqU2ppaQiMAgBMB2JZwAAUzJLFJZp1iAAAP7gBl6OJ4lY9r8mzSWIBKNbqESCSRVP2q3ut2vUT0lQlHV9dWj/UY8lQwMx3i4AAA==",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 309,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 494,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 772,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-164947-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-165006",
+        "fileName": "Screenshot 2026-11-30 165006.png",
+        "slug": "screenshot-2026-11-30-165006",
+        "alt": "Immpact.tech - assigned sales tasks and deliverables tracker, desktop view",
+        "orientation": "desktop",
+        "width": 1886,
+        "height": 902,
+        "blurDataUrl": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAwCdASoYAAsAPu1iqk2ppaQiMAgBMB2JZwAAV/RMEzOPKAAA/uetyhvvXAXQw3+ILgtgnrF9TcqZmOB1tbEBNI7IorblJnlUv0uzYb7DNxXLj8nBRUoAAAA=",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 306,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 490,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 765,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165006-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-165053",
+        "fileName": "Screenshot 2026-11-30 165053.png",
+        "slug": "screenshot-2026-11-30-165053",
+        "alt": "Immpact.tech - rewards balance and referral credentials view, desktop view",
+        "orientation": "desktop",
+        "width": 1870,
+        "height": 900,
+        "blurDataUrl": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACQAwCdASoYAAwAPu1iqk2ppaQiMAgBMB2JZQAAW5j1/4UM77gAAP7vw/TTpntGlbStpE8UsDf/jrmHQYXl+4ii2T2zqi+A61DLPMAU0jm4GzKb/uNQAAAA",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 308,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 493,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 770,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165053-1600w.avif"
+          }
+        ]
+      },
+      {
+        "id": "immpact-tech-screenshot-2026-11-30-165106",
+        "fileName": "Screenshot 2026-11-30 165106.png",
+        "slug": "screenshot-2026-11-30-165106",
+        "alt": "Immpact.tech - real-time sales notifications center, desktop view",
+        "orientation": "desktop",
+        "width": 1866,
+        "height": 892,
+        "blurDataUrl": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JZwAAW5jyo0AAAP7v0OB4NAm7S3Iz32jiYVq6nLH2PvXgc1nYFTkteMsAb0AA",
+        "src": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1024w.webp",
+        "srcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-640w.webp 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1024w.webp 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1600w.webp 1600w",
+        "avifSrcSet": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-640w.avif 640w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1024w.avif 1024w, /optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1600w.avif 1600w",
+        "variants": [
+          {
+            "width": 640,
+            "height": 306,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-640w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-640w.avif"
+          },
+          {
+            "width": 1024,
+            "height": 490,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1024w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1024w.avif"
+          },
+          {
+            "width": 1600,
+            "height": 765,
+            "webp": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1600w.webp",
+            "avif": "/optimized-projects/immpact-tech/screenshot-2026-11-30-165106-1600w.avif"
+          }
+        ]
+      }
+    ]
+  }
+}

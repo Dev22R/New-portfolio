@@ -1,7 +1,6 @@
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import { useParams, Link } from "react-router-dom";
-import { ArrowLeft, ArrowUpRight, CheckCircle2, Image as ImageIcon } from "lucide-react";
-import { GithubIcon } from "../components/common/SocialIcons";
+import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import SeoHead from "../components/common/SeoHead";
 import Container from "../components/ui/Container";
 import Section from "../components/ui/Section";
@@ -9,6 +8,17 @@ import Card from "../components/ui/Card";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
 import { projectsData } from "../data/portfolio";
+
+const ProjectGallery = lazy(() => import("../components/ui/ProjectGallery"));
+
+function GalleryFallback() {
+  return (
+    <div
+      aria-hidden="true"
+      className="rounded-[var(--radius-lg)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)]/70 aspect-[16/10] animate-pulse"
+    />
+  );
+}
 
 export default function ProjectDetailPage() {
   const { slug } = useParams();
@@ -74,8 +84,8 @@ export default function ProjectDetailPage() {
               {project.shortDescription}
             </p>
 
-            <div className="flex flex-wrap gap-3 pt-2">
-              {project.liveUrl && (
+            {project.liveUrl && (
+              <div className="flex flex-wrap gap-3 pt-2">
                 <Button
                   href={project.liveUrl}
                   variant="primary"
@@ -85,36 +95,15 @@ export default function ProjectDetailPage() {
                 >
                   Live Demo
                 </Button>
-              )}
-              {project.githubUrl && (
-                <Button
-                  href={project.githubUrl}
-                  variant="outline"
-                  size="md"
-                  icon={GithubIcon}
-                >
-                  View GitHub
-                </Button>
-              )}
-            </div>
-          </div>
-
-          {/* Screenshot */}
-          <div className="mb-10 overflow-hidden rounded-[var(--radius-lg)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)] aspect-[16/9] flex items-center justify-center">
-            {project.screenshot ? (
-              <img
-                src={project.screenshot}
-                alt={`${project.title} screenshot`}
-                className="w-full h-full object-cover"
-              />
-            ) : (
-              <div className="flex flex-col items-center gap-2 text-center px-4">
-                <ImageIcon className="w-8 h-8 text-[var(--text-muted)]" aria-hidden="true" />
-                <span className="font-mono text-xs text-[var(--text-muted)]">
-                  [ADD: Project Screenshot — {project.title}]
-                </span>
               </div>
             )}
+          </div>
+
+          {/* Screenshot Gallery */}
+          <div className="mb-10">
+            <Suspense fallback={<GalleryFallback />}>
+              <ProjectGallery project={project} showThumbnails />
+            </Suspense>
           </div>
 
           {/* Problem / Solution / Result */}

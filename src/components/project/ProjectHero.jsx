@@ -8,7 +8,6 @@ import {
   Terminal,
   Activity
 } from "lucide-react";
-import { GithubIcon } from "../common/SocialIcons";
 import Button from "../common/Button";
 
 export default function ProjectHero({ project, index = "01" }) {

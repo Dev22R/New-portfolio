@@ -24,7 +24,6 @@ export const personalData = {
   ],
   contact: {
     email: "devendramukati63425@gmail.com",
-    github: "https://github.com/Dev22R",
     linkedin: "https://www.linkedin.com/in/devendra-mukati-b4900b324/",
     twitter: "https://x.com/devendramukati",
     phone: "+91 (Contact on Request)",

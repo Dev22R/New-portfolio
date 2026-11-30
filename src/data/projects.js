@@ -150,8 +150,7 @@ export const projectsData = [
       { step: "03", name: "Subadmin Portal", tech: "Permission-Based Console" },
       { step: "04", name: "Unified Backend", tech: "Express REST + MongoDB" }
     ],
-    liveUrl: "https://gharzoreality.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://gharzoreality.com"
   },
   {
     id: "agriebook-hub",
@@ -327,8 +326,7 @@ export const projectsData = [
       { step: "03", name: "Admin Portal", tech: "admin.agriebookhub.com" },
       { step: "04", name: "Subadmin Triage", tech: "subadmin.agriebookhub.com" }
     ],
-    liveUrl: "https://agriebookhub.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://agriebookhub.com"
   },
   {
     id: "campuscloud360",
@@ -486,7 +484,6 @@ export const projectsData = [
       { step: "03", name: "Library Portal", tech: "library.campuscloud360.com" },
       { step: "04", name: "Shared Identity", tech: "Express REST + MongoDB" }
     ],
-    liveUrl: "https://account.campuscloud360.com",
-    githubUrl: "https://github.com/Dev22R"
+    liveUrl: "https://account.campuscloud360.com"
   }
 ];

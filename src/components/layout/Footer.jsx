@@ -1,6 +1,6 @@
 import React from "react";
 import { Mail } from "lucide-react";
-import { GithubIcon, LinkedinIcon } from "../common/SocialIcons";
+import { LinkedinIcon } from "../common/SocialIcons";
 import { personalData } from "../../data/portfolio";
 import Container from "../ui/Container";
 
@@ -21,16 +21,6 @@ export default function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center gap-4 text-sm">
-            <a
-              href={personalData.contact.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub profile"
-              className="inline-flex items-center gap-1.5 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
-            >
-              <GithubIcon className="w-4 h-4" />
-              <span>GitHub</span>
-            </a>
             <a
               href={personalData.contact.linkedin}
               target="_blank"

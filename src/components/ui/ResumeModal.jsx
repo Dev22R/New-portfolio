@@ -20,7 +20,6 @@ export default function ResumeModal({ isOpen, onClose }) {
 DEVENDRA MUKATI — FULL STACK DEVELOPER & MERN ARCHITECT
 Location: ${personalData.location}
 Email: ${personalData.contact.email}
-GitHub: ${personalData.contact.github}
 LinkedIn: ${personalData.contact.linkedin}
 ================================================
 
@@ -93,7 +92,6 @@ ${experienceData.map(e => `${e.position} | ${e.company} (${e.startDate} - ${e.en
             <div className="flex flex-wrap gap-4 text-xs font-mono text-[var(--text-muted)] mt-2">
               <span>LOC: {personalData.location}</span>
               <span>EMAIL: {personalData.contact.email}</span>
-              <span>GITHUB: {personalData.contact.github}</span>
             </div>
           </div>
 
