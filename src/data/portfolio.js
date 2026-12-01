@@ -32,8 +32,10 @@ export const personalData = {
   isAvailable: true,
   location: "Indore, Madhya Pradesh, India",
   timezone: "IST (UTC+5:30)",
-  photoUrl: "", // [ADD: Profile Photo URL or import from src/assets/]
+  photoUrl: "/profile/WhatsApp%20Image%202026-12-01%20at%2011.08.55%20AM.jpeg",
   photoAlt: "Devendra Mukati — MERN Stack Developer",
+  idCardUrl: "/profile/WhatsApp%20Image%202026-11-30%20at%204.47.04%20PM.jpeg",
+  idCardAlt: "Devendra Mukati — Acore IT Hub Company ID Card",
   bio: [
     "MERN Stack Developer with hands-on experience across the frontend and backend of live, production-grade applications. Comfortable owning a feature end to end — from building responsive React interfaces to designing REST APIs and role-based access systems.",
     "Currently working at Acore IT Hub Pvt Limited on multi-panel platforms spanning real estate, agri-tech, educational SaaS, and sales and referral systems, including recent experience integrating GenAI capabilities into API workflows. Actively looking for a new opportunity."

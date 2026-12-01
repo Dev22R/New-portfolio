@@ -1,11 +1,12 @@
 import React from "react";
-import { MapPin, Briefcase, Mail, FileText, User } from "lucide-react";
+import { MapPin, Briefcase, Mail, FileText } from "lucide-react";
 import SeoHead from "../components/common/SeoHead";
 import Container from "../components/ui/Container";
 import Section from "../components/ui/Section";
 import Card from "../components/ui/Card";
 import Badge from "../components/ui/Badge";
 import Button from "../components/ui/Button";
+import ProfileImageShowcase from "../components/ui/ProfileImageShowcase";
 import { personalData } from "../data/portfolio";
 
 export default function AboutPage() {
@@ -71,24 +72,14 @@ export default function AboutPage() {
             {/* Profile Photo / Quick Facts */}
             <div className="lg:col-span-5 space-y-6">
               <Card className="p-6">
-                <div className="aspect-[4/3] rounded-[var(--radius-md)] border border-[var(--border-subtle)] bg-[var(--bg-subtle)] flex items-center justify-center overflow-hidden mb-5">
-                  {personalData.photoUrl ? (
-                    <img
-                      src={personalData.photoUrl}
-                      alt={personalData.photoAlt}
-                      className="w-full h-full object-cover"
-                    />
-                  ) : (
-                    <div className="flex flex-col items-center gap-2 text-center px-4">
-                      <div className="w-16 h-16 rounded-full bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex items-center justify-center">
-                        <User className="w-7 h-7 text-[var(--text-muted)]" aria-hidden="true" />
-                      </div>
-                      <span className="font-mono text-xs text-[var(--text-muted)]">
-                        [ADD: Profile Photo]
-                      </span>
-                    </div>
-                  )}
-                </div>
+                <ProfileImageShowcase
+                  photoUrl={personalData.photoUrl}
+                  photoAlt={personalData.photoAlt}
+                  idCardUrl={personalData.idCardUrl}
+                  idCardAlt={personalData.idCardAlt}
+                  name={personalData.name}
+                  role={personalData.role}
+                />
 
                 <dl className="space-y-3 text-sm">
                   <div className="flex items-center justify-between py-2 border-b border-[var(--border-subtle)]">
