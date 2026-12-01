@@ -19,7 +19,7 @@ export default function Badge({
 }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border font-mono text-xs font-medium leading-none ${
+      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border font-mono text-xs font-medium leading-snug max-w-full ${
         BADGE_VARIANTS[variant] || BADGE_VARIANTS.neutral
       } ${className}`}
     >

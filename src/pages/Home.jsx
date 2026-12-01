@@ -54,21 +54,36 @@ export default function Home() {
         <Container className="relative py-14 sm:py-20 lg:py-24">
           <div className="max-w-3xl space-y-6">
             {/* Status & Location */}
-            <div className="flex flex-wrap items-center gap-2.5">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2.5">
               {openToWork ? (
-                <Badge variant="status">
-                  <span className="h-2 w-2 rounded-full bg-current" aria-hidden="true" />
-                  <span>{statusText}</span>
-                </Badge>
+                <div className="inline-flex items-start sm:items-center gap-2.5 px-3.5 py-2 rounded-xl sm:rounded-full border border-[var(--status-border)] bg-[var(--status-bg)] text-[var(--status-fg)] shadow-sm max-w-full">
+                  <span
+                    className="relative flex h-2.5 w-2.5 shrink-0 mt-1 sm:mt-0"
+                    aria-hidden="true"
+                  >
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-current opacity-60" />
+                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-current" />
+                  </span>
+                  <span className="text-xs sm:text-[13px] font-medium leading-snug break-words">
+                    {statusText}
+                  </span>
+                </div>
               ) : roleSummary ? (
-                <Badge variant="neutral">
-                  <span>{roleSummary}</span>
-                </Badge>
+                <div className="inline-flex items-start sm:items-center gap-2 px-3.5 py-2 rounded-xl sm:rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)] text-[var(--text-secondary)] shadow-sm max-w-full">
+                  <span
+                    className="h-2 w-2 rounded-full bg-[var(--accent)] shrink-0 mt-1.5 sm:mt-0"
+                    aria-hidden="true"
+                  />
+                  <span className="text-xs sm:text-[13px] font-medium leading-snug break-words">
+                    {roleSummary}
+                  </span>
+                </div>
               ) : null}
-              <Badge variant="neutral">
-                <MapPin className="w-3.5 h-3.5" aria-hidden="true" />
+
+              <div className="inline-flex items-center gap-1.5 self-start sm:self-auto px-3 py-1.5 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]/80 text-xs font-medium text-[var(--text-secondary)]">
+                <MapPin className="w-3.5 h-3.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
                 <span>{personalData.location}</span>
-              </Badge>
+              </div>
             </div>
 
             {/* Name & Role */}
