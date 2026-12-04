@@ -112,7 +112,7 @@ export default function ContactForm() {
             Send a Message
           </h2>
           <p className="text-sm text-[var(--text-muted)] mt-1">
-            Share details about a role, internship, or project.
+            Share details about a role or project.
           </p>
         </div>
 
